@@ -1,7 +1,7 @@
 extends Label
 
 @onready var player = $"../.."
-const total = 2
+const total = 10
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -10,7 +10,7 @@ func _ready() -> void:
 	
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	text = str(player.collected) + "/" + str(total)
 	
 	# Hides UI upon collecting all rocks
@@ -19,4 +19,4 @@ func _process(delta: float) -> void:
 		$"../../Index".hide()
 		$"../LineEdit".hide()
 		$"../IndexButton".hide()
-			
+		$"../../CollectionUI/CollectionUIBox".hide()

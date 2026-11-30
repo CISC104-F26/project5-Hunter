@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cg0bkkko381wd"]
+
+[node name="CollectionUI" type="Control" unique_id=546031587]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CollectionUIBox" type="ColorRect" parent="." unique_id=385094206]
+layout_mode = 0
+offset_left = 1199.0
+offset_top = 368.0
+offset_right = 1602.0
+offset_bottom = 495.0
+color = Color(0, 0, 0, 0.39215687)
+
+[node name="CollectionUIText" type="RichTextLabel" parent="CollectionUIBox" unique_id=693430409]
+layout_mode = 0
+offset_right = 403.0
+offset_bottom = 127.0
+theme_override_font_sizes/normal_font_size = 30
+text = "You already collected lorem ipsum"
+horizontal_alignment = 1
+vertical_alignment = 1

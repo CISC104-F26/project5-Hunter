@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://bu8ppkrot11wm"]
+
+[ext_resource type="Script" uid="uid://hnfubwooqarq" path="res://Scripts/player.gd" id="1_2c62f"]
+[ext_resource type="Texture2D" uid="uid://cjvlkx0d4uk7f" path="res://Image Assets/icon.svg" id="2_gyfs4"]
+[ext_resource type="PackedScene" uid="uid://c8q280uhef2ib" path="res://Scenes/index.tscn" id="3_d5x1h"]
+[ext_resource type="Script" uid="uid://rdmvnp83mat1" path="res://Scripts/camera_2d.gd" id="3_hq1ik"]
+[ext_resource type="PackedScene" uid="uid://8u08r54j4wu7" path="res://Scenes/game_ui.tscn" id="5_8mm7a"]
+[ext_resource type="Script" uid="uid://40k5ba2pcb3u" path="res://Scripts/ui_progress.gd" id="6_66tet"]
+[ext_resource type="PackedScene" uid="uid://ulcpfp7hk8qd" path="res://Scenes/menu.tscn" id="7_nfk4m"]
+[ext_resource type="PackedScene" uid="uid://cg0bkkko381wd" path="res://Scenes/collection_ui.tscn" id="8_7ycvg"]
+[ext_resource type="Texture2D" uid="uid://f1seh7u1dmj2" path="res://Image Assets/Rock Assets/Normanly Rock.svg" id="9_7ycvg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ra2i3"]
+size = Vector2(128, 128)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_66tet"]
+size = Vector2(119, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2c62f"]
+size = Vector2(2436, 22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_otjlk"]
+size = Vector2(125, 125)
+
+[node name="Node2D" type="Node2D" unique_id=236159428]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=762714921]
+position = Vector2(575, 323)
+script = ExtResource("1_2c62f")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=1784517068]
+position = Vector2(0, 208)
+texture = ExtResource("2_gyfs4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1502946256]
+position = Vector2(0, 208)
+shape = SubResource("RectangleShape2D_ra2i3")
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=895102182]
+zoom = Vector2(0.5, 0.5)
+script = ExtResource("3_hq1ik")
+
+[node name="Index" parent="Player" unique_id=990437416 instance=ExtResource("3_d5x1h")]
+visible = false
+offset_left = -0.7279663
+offset_top = 1.3240051
+offset_right = -0.7279663
+offset_bottom = 1.3240051
+
+[node name="GameUi" parent="Player" unique_id=935865849 instance=ExtResource("5_8mm7a")]
+
+[node name="IndexButton" parent="Player/GameUi" index="1" unique_id=974243128]
+toggle_mode = true
+action_mode = 0
+
+[node name="CaseWarning" parent="Player/GameUi/LineEdit" parent_id_path=PackedInt32Array(935865849, 981712906) index="0" unique_id=970632956]
+visible = false
+
+[node name="UIProgress" parent="Player/GameUi" index="3" unique_id=1580013718]
+script = ExtResource("6_66tet")
+
+[node name="Menu" parent="Player" unique_id=391373488 instance=ExtResource("7_nfk4m")]
+visible = false
+offset_left = -331.0
+offset_top = -90.0
+offset_right = -331.0
+offset_bottom = -90.0
+
+[node name="Camera2D" parent="Player/Menu" index="1" unique_id=354404124]
+visible = true
+
+[node name="CollectionUI" parent="Player" unique_id=546031587 instance=ExtResource("8_7ycvg")]
+
+[node name="CollectionUIBox" parent="Player/CollectionUI" index="0" unique_id=385094206]
+z_index = 25
+
+[node name="StaticBodyFolder" type="Node" parent="." unique_id=2091817908]
+
+[node name="OnewayPart" type="StaticBody2D" parent="StaticBodyFolder" unique_id=526187446]
+position = Vector2(918, -313)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBodyFolder/OnewayPart" unique_id=24922544]
+position = Vector2(50, 679)
+shape = SubResource("RectangleShape2D_66tet")
+one_way_collision = true
+
+[node name="Part" type="StaticBody2D" parent="StaticBodyFolder" unique_id=1494731567]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBodyFolder/Part" unique_id=1036119855]
+position = Vector2(567, 646)
+shape = SubResource("RectangleShape2D_2c62f")
+
+[node name="RockFolder" type="Node" parent="." unique_id=224595764]
+
+[node name="NormanlyRock" type="Area2D" parent="RockFolder" unique_id=1809021317]
+position = Vector2(13, -17)
+
+[node name="Rock1" type="Sprite2D" parent="RockFolder/NormanlyRock" unique_id=1580850410]
+position = Vector2(1341.5, 569.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("9_7ycvg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RockFolder/NormanlyRock" unique_id=426927791]
+position = Vector2(1341.5, 569.5)
+shape = SubResource("RectangleShape2D_otjlk")
+
+[connection signal="toggled" from="Player/GameUi/IndexButton" to="Player" method="_on_index_button_toggled"]
+[connection signal="editing_toggled" from="Player/GameUi/LineEdit" to="Player" method="_on_line_edit_editing_toggled"]
+[connection signal="text_submitted" from="Player/GameUi/LineEdit" to="Player" method="_on_line_edit_text_submitted"]
+[connection signal="pressed" from="Player/Menu/MenuButton" to="Player" method="_on_menu_button_pressed"]
+[connection signal="body_entered" from="RockFolder/NormanlyRock" to="Player" method="_on_normanly_rock_body_entered"]
+
+[editable path="Player/Index"]
+[editable path="Player/GameUi"]
+[editable path="Player/Menu"]
+[editable path="Player/CollectionUI"]

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d02ik5j8d1fj4"
-path="res://.godot/imported/Screenshot 2025-03-10 235007.png-c869a9147fb3b766ff1b626fe76b76ca.ctex"
+uid="uid://buc1yvq1o1qhy"
+path="res://.godot/imported/Rainbow Rock.svg-c225b51f6debb854a2118d2610450561.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Screenshot 2025-03-10 235007.png"
-dest_files=["res://.godot/imported/Screenshot 2025-03-10 235007.png-c869a9147fb3b766ff1b626fe76b76ca.ctex"]
+source_file="res://Image Assets/Rock Assets/Rainbow Rock.svg"
+dest_files=["res://.godot/imported/Rainbow Rock.svg-c225b51f6debb854a2118d2610450561.ctex"]
 
 [params]
 
@@ -38,3 +38,6 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
+svg/scale=1.0
+editor/scale_with_editor_scale=false
+editor/convert_colors_with_editor_theme=false
