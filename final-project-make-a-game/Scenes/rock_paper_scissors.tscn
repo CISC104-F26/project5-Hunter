@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://b553u8vosogui"]
+
+[ext_resource type="Script" uid="uid://dijw5pbj1m30u" path="res://Scripts/rock_paper_scissors.gd" id="1_j5rxa"]
+[ext_resource type="Texture2D" uid="uid://cjvlkx0d4uk7f" path="res://Assets/icon.svg" id="2_6mx7l"]
+
+[node name="rock_paper_scissors" type="Control" unique_id=1715227862]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_j5rxa")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=153728730]
+zoom = Vector2(0.5, 0.5)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=992518454]
+layout_mode = 0
+offset_left = -542.0
+offset_top = -434.0
+offset_right = -244.0
+offset_bottom = -209.0
+
+[node name="PaperButton" type="Button" parent="." unique_id=282183789]
+layout_mode = 0
+offset_left = -147.0
+offset_top = 121.0
+offset_right = 145.0
+offset_bottom = 413.0
+icon = ExtResource("2_6mx7l")
+icon_alignment = 1
+expand_icon = true
+
+[node name="RockButton" type="Button" parent="." unique_id=145382686]
+layout_mode = 0
+offset_left = -799.0
+offset_top = 128.0
+offset_right = -507.0
+offset_bottom = 420.0
+text = "Rock"
+icon = ExtResource("2_6mx7l")
+icon_alignment = 1
+expand_icon = true
+
+[node name="ScissorsButton" type="Button" parent="." unique_id=1734642142]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 109.0
+offset_right = 804.0
+offset_bottom = 401.0
+icon = ExtResource("2_6mx7l")
+icon_alignment = 1
+expand_icon = true
+
+[node name="OutcomeText" type="RichTextLabel" parent="." unique_id=1931551533]
+layout_mode = 0
+offset_left = -111.0
+offset_top = -163.0
+offset_right = 122.0
+offset_bottom = -83.0
+theme_override_font_sizes/normal_font_size = 50
+text = "You Won"
+
+[connection signal="pressed" from="PaperButton" to="." method="_on_paper_button_pressed"]
+[connection signal="pressed" from="RockButton" to="." method="_on_rock_button_pressed"]
+[connection signal="pressed" from="ScissorsButton" to="." method="_on_scissors_button_pressed"]

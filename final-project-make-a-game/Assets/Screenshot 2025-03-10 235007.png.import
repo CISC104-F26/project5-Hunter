@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cc0pfiuwugosh"
-path="res://.godot/imported/Speed Rock 4.svg-fc082ff119cd11acadfb244ca93b779d.ctex"
+uid="uid://d02ik5j8d1fj4"
+path="res://.godot/imported/Screenshot 2025-03-10 235007.png-04fd3a45b3e90f5ebd6af50c483dfe06.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Image Assets/Rock Assets/Speed Rock 4.svg"
-dest_files=["res://.godot/imported/Speed Rock 4.svg-fc082ff119cd11acadfb244ca93b779d.ctex"]
+source_file="res://Assets/Screenshot 2025-03-10 235007.png"
+dest_files=["res://.godot/imported/Screenshot 2025-03-10 235007.png-04fd3a45b3e90f5ebd6af50c483dfe06.ctex"]
 
 [params]
 
@@ -38,6 +38,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false

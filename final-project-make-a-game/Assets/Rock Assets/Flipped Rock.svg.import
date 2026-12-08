@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cjvlkx0d4uk7f"
-path="res://.godot/imported/icon.svg-b066f9b7764ffc3f0ac8c76a374a5744.ctex"
+uid="uid://duyp4kll7ktl6"
+path="res://.godot/imported/Flipped Rock.svg-7fc31ef06cae353783857786f732f366.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Image Assets/icon.svg"
-dest_files=["res://.godot/imported/icon.svg-b066f9b7764ffc3f0ac8c76a374a5744.ctex"]
+source_file="res://Assets/Rock Assets/Flipped Rock.svg"
+dest_files=["res://.godot/imported/Flipped Rock.svg-7fc31ef06cae353783857786f732f366.ctex"]
 
 [params]
 
