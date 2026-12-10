@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://b553u8vosogui"]
 
 [ext_resource type="Script" uid="uid://dijw5pbj1m30u" path="res://Scripts/rock_paper_scissors.gd" id="1_j5rxa"]
-[ext_resource type="Texture2D" uid="uid://cjvlkx0d4uk7f" path="res://Assets/icon.svg" id="2_6mx7l"]
+[ext_resource type="Texture2D" uid="uid://bgls3p1h5xo75" path="res://Assets/images.jpg" id="2_jc0sq"]
+[ext_resource type="Texture2D" uid="uid://ugtu5aqvxsuq" path="res://Assets/images.png" id="3_nnacx"]
+[ext_resource type="Texture2D" uid="uid://d3o2g75041xhl" path="res://Assets/5a564901ef77ff6ba7c4c08ae192e845.jpg" id="4_kqvoo"]
 
-[node name="rock_paper_scissors" type="Control" unique_id=1715227862]
+[node name="RockPaperScissors" type="Control" unique_id=1715227862]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,56 +14,276 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_j5rxa")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=153728730]
+[node name="Background" type="Control" parent="." unique_id=794572905]
+z_index = 40
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BG" type="ColorRect" parent="Background" unique_id=522161279]
+z_index = 40
+layout_mode = 0
+offset_left = -929.0
+offset_top = -599.0
+offset_right = 933.0
+offset_bottom = 490.0
+color = Color(0.27022174, 0.27022198, 0.27022186, 0.5019608)
+
+[node name="OppSelectionBG" type="ColorRect" parent="Background" unique_id=992518454]
+z_index = 40
+layout_mode = 0
+offset_left = 354.0
+offset_top = -197.0
+offset_right = 685.0
+offset_bottom = 134.0
+color = Color(0.15487596, 0.154876, 0.15487596, 0.83137256)
+
+[node name="PlayerBox" type="ColorRect" parent="Background" unique_id=1697276660]
+z_index = 40
+layout_mode = 0
+offset_left = -825.0
+offset_top = -526.0
+offset_right = -42.0
+offset_bottom = 415.0
+color = Color(0.27022174, 0.27022198, 0.27022186, 0.5019608)
+
+[node name="OppBox" type="ColorRect" parent="Background" unique_id=968722799]
+z_index = 40
+layout_mode = 0
+offset_left = 276.0
+offset_top = -461.0
+offset_right = 775.0
+offset_bottom = 329.33423
+color = Color(0.27022174, 0.27022198, 0.27022186, 0.5019608)
+
+[node name="SelectionBG" type="ColorRect" parent="Background" unique_id=1473486710]
+z_index = 40
+layout_mode = 0
+offset_left = -441.0
+offset_top = -199.0
+offset_right = -207.0
+offset_bottom = 35.0
+scale = Vector2(1.3999999, 1.3999999)
+color = Color(0.15487596, 0.154876, 0.15487596, 0.83137256)
+
+[node name="You" type="RichTextLabel" parent="Background" unique_id=300709370]
+z_index = 40
+layout_mode = 0
+offset_left = -299.0
+offset_top = -493.0
+offset_right = -136.0
+offset_bottom = -381.0
+theme_override_font_sizes/normal_font_size = 80
+text = "You"
+
+[node name="Vs" type="RichTextLabel" parent="Background" unique_id=803664729]
+z_index = 40
+layout_mode = 0
+offset_left = 35.0
+offset_top = -139.0
+offset_right = 237.0
+offset_bottom = 68.0
+theme_override_font_sizes/normal_font_size = 150
+text = "VS"
+
+[node name="Info" type="RichTextLabel" parent="Background" unique_id=1412287651]
+z_index = 40
+layout_mode = 0
+offset_left = -476.0
+offset_top = -370.0
+offset_right = -111.0
+offset_bottom = -246.0
+theme_override_font_sizes/normal_font_size = 40
+text = "Win twice in a row
+to collect the rock"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Opponent" type="RichTextLabel" parent="Background" unique_id=586190104]
+z_index = 40
+layout_mode = 0
+offset_left = 320.0
+offset_top = -404.0
+offset_right = 731.0
+offset_bottom = -292.0
+theme_override_font_sizes/normal_font_size = 80
+text = "Opponent"
+
+[node name="Total" type="Label" parent="Background" unique_id=1885969208]
+z_index = 40
+layout_mode = 0
+offset_left = -173.0
+offset_top = 324.0
+offset_right = -91.0
+offset_bottom = 397.0
+theme_override_font_sizes/font_size = 50
+text = "0/2"
+
+[node name="OutcomeText" type="RichTextLabel" parent="Background" unique_id=1931551533]
+visible = false
+z_index = 45
+layout_mode = 0
+offset_left = 7.0
+offset_top = 57.0
+offset_right = 242.0
+offset_bottom = 163.0
+theme_override_font_sizes/normal_font_size = 60
+text = "Win"
+horizontal_alignment = 1
+
+[node name="Confirm" type="Button" parent="Background" unique_id=676937055]
+visible = false
+modulate = Color(0, 0.98876613, 0, 1)
+z_index = 45
+layout_mode = 0
+offset_left = -425.0
+offset_top = 171.0
+offset_right = -120.0
+offset_bottom = 269.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 50
+text = "Confirm"
+
+[node name="Clear" type="Button" parent="Background" unique_id=1684094364]
+visible = false
+modulate = Color(1, 0, 0, 1)
+z_index = 45
+layout_mode = 0
+offset_left = -395.0
+offset_top = 195.00003
+offset_right = -157.0
+offset_bottom = 247.00003
+theme_override_font_sizes/font_size = 30
+text = "Clear
+"
+
+[node name="SelectionImgs" type="Control" parent="." unique_id=1330440241]
+z_index = 40
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RockSelect" type="TextureRect" parent="SelectionImgs" unique_id=1929494071]
+visible = false
+z_index = 45
+layout_mode = 0
+offset_left = -406.0
+offset_top = -165.0
+offset_right = -226.0
+offset_bottom = 15.0
+scale = Vector2(1.3999999, 1.3999999)
+texture = ExtResource("2_jc0sq")
+expand_mode = 1
+
+[node name="PaperSelect" type="TextureRect" parent="SelectionImgs" unique_id=220179789]
+visible = false
+z_index = 45
+layout_mode = 0
+offset_left = -406.0
+offset_top = -165.0
+offset_right = -226.0
+offset_bottom = 15.0
+scale = Vector2(1.3999999, 1.3999999)
+texture = ExtResource("3_nnacx")
+expand_mode = 1
+
+[node name="ScissorsSelect" type="TextureRect" parent="SelectionImgs" unique_id=210923078]
+visible = false
+z_index = 45
+layout_mode = 0
+offset_left = -406.0
+offset_top = -165.0
+offset_right = -226.0
+offset_bottom = 15.0
+scale = Vector2(1.3999999, 1.3999999)
+texture = ExtResource("4_kqvoo")
+expand_mode = 1
+
+[node name="RockOpp" type="TextureRect" parent="SelectionImgs" unique_id=1637520313]
+visible = false
+z_index = 45
+layout_mode = 0
+offset_left = 383.0
+offset_top = -160.0
+offset_right = 563.0
+offset_bottom = 20.0
+scale = Vector2(1.52, 1.52)
+texture = ExtResource("2_jc0sq")
+expand_mode = 1
+
+[node name="PaperOpp" type="TextureRect" parent="SelectionImgs" unique_id=1992516211]
+visible = false
+z_index = 45
+layout_mode = 0
+offset_left = 383.0
+offset_top = -160.0
+offset_right = 563.0
+offset_bottom = 20.0
+scale = Vector2(1.52, 1.52)
+texture = ExtResource("3_nnacx")
+expand_mode = 1
+
+[node name="ScissorsOpp" type="TextureRect" parent="SelectionImgs" unique_id=1360663513]
+visible = false
+z_index = 45
+layout_mode = 0
+offset_left = 383.0
+offset_top = -160.0
+offset_right = 563.0
+offset_bottom = 20.0
+scale = Vector2(1.52, 1.52)
+texture = ExtResource("4_kqvoo")
+expand_mode = 1
+
+[node name="Choices" type="Control" parent="." unique_id=1527486953]
+z_index = 40
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="RockButton" type="Button" parent="Choices" unique_id=145382686]
+z_index = 40
+layout_mode = 0
+offset_left = -783.00006
+offset_top = -488.00006
+offset_right = -491.00006
+offset_bottom = -196.00006
+scale = Vector2(0.617141, 0.617141)
+text = "Rock"
+icon = ExtResource("2_jc0sq")
+icon_alignment = 1
+expand_icon = true
+
+[node name="PaperButton" type="Button" parent="Choices" unique_id=282183789]
+z_index = 40
+layout_mode = 0
+offset_left = -785.0
+offset_top = -147.0
+offset_right = -493.0
+offset_bottom = 145.0
+scale = Vector2(0.617141, 0.617141)
+icon = ExtResource("3_nnacx")
+icon_alignment = 1
+expand_icon = true
+
+[node name="ScissorsButton" type="Button" parent="Choices" unique_id=1734642142]
+z_index = 40
+layout_mode = 0
+offset_left = -786.00006
+offset_top = 193.00006
+offset_right = -494.00006
+offset_bottom = 485.00006
+scale = Vector2(0.617141, 0.617141)
+icon = ExtResource("4_kqvoo")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1833380593]
+z_index = 10
 zoom = Vector2(0.5, 0.5)
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=992518454]
-layout_mode = 0
-offset_left = -542.0
-offset_top = -434.0
-offset_right = -244.0
-offset_bottom = -209.0
-
-[node name="PaperButton" type="Button" parent="." unique_id=282183789]
-layout_mode = 0
-offset_left = -147.0
-offset_top = 121.0
-offset_right = 145.0
-offset_bottom = 413.0
-icon = ExtResource("2_6mx7l")
-icon_alignment = 1
-expand_icon = true
-
-[node name="RockButton" type="Button" parent="." unique_id=145382686]
-layout_mode = 0
-offset_left = -799.0
-offset_top = 128.0
-offset_right = -507.0
-offset_bottom = 420.0
-text = "Rock"
-icon = ExtResource("2_6mx7l")
-icon_alignment = 1
-expand_icon = true
-
-[node name="ScissorsButton" type="Button" parent="." unique_id=1734642142]
-layout_mode = 0
-offset_left = 512.0
-offset_top = 109.0
-offset_right = 804.0
-offset_bottom = 401.0
-icon = ExtResource("2_6mx7l")
-icon_alignment = 1
-expand_icon = true
-
-[node name="OutcomeText" type="RichTextLabel" parent="." unique_id=1931551533]
-layout_mode = 0
-offset_left = -111.0
-offset_top = -163.0
-offset_right = 122.0
-offset_bottom = -83.0
-theme_override_font_sizes/normal_font_size = 50
-text = "You Won"
-
-[connection signal="pressed" from="PaperButton" to="." method="_on_paper_button_pressed"]
-[connection signal="pressed" from="RockButton" to="." method="_on_rock_button_pressed"]
-[connection signal="pressed" from="ScissorsButton" to="." method="_on_scissors_button_pressed"]
+[connection signal="pressed" from="Background/Confirm" to="." method="_on_confirm_pressed"]
+[connection signal="pressed" from="Background/Clear" to="." method="_on_clear_pressed"]
+[connection signal="pressed" from="Choices/RockButton" to="." method="_on_rock_button_pressed"]
+[connection signal="pressed" from="Choices/PaperButton" to="." method="_on_paper_button_pressed"]
+[connection signal="pressed" from="Choices/ScissorsButton" to="." method="_on_scissors_button_pressed"]

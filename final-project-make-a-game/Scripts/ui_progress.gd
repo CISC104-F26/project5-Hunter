@@ -1,7 +1,7 @@
 extends Label
 
 @onready var player = $"../.."
-const total = 10
+const total = 6
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

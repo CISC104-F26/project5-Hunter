@@ -1,5 +1,10 @@
 [gd_scene format=3 uid="uid://ulcpfp7hk8qd"]
 
+[ext_resource type="Texture2D" uid="uid://f1seh7u1dmj2" path="res://Assets/Rock Assets/Normanly Rock.svg" id="1_158mb"]
+[ext_resource type="Texture2D" uid="uid://buc1yvq1o1qhy" path="res://Assets/Rock Assets/Rainbow Rock.svg" id="2_wwsa2"]
+[ext_resource type="Texture2D" uid="uid://dpp43wi1rsik2" path="res://Assets/Rock Assets/Rock Paper Scissors Rock.svg" id="3_jsrd8"]
+[ext_resource type="Texture2D" uid="uid://cc0pfiuwugosh" path="res://Assets/Rock Assets/Speed Rock 4.svg" id="4_wbdvm"]
+
 [node name="Menu" type="Control" unique_id=391373488]
 layout_mode = 3
 anchors_preset = 15
@@ -8,34 +13,28 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Logo [REPLACE]" type="Label" parent="." unique_id=1358562970]
-z_index = 16
+[node name="Logo" type="Label" parent="." unique_id=1358562970]
+z_index = 30
 layout_mode = 0
-offset_left = 91.0
-offset_top = -353.0
-offset_right = 570.0
-offset_bottom = -270.0
-theme_override_font_sizes/font_size = 60
+offset_left = -648.0
+offset_top = -450.0
+offset_right = 1352.0
+offset_bottom = -108.0
+theme_override_font_sizes/font_size = 250
 text = "FIND THE ROCKS"
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=354404124]
-visible = false
-z_index = 100
-position = Vector2(329, 89)
-zoom = Vector2(0.5, 0.5)
-
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1056896601]
-z_index = 12
+z_index = 25
 layout_mode = 0
 offset_left = -868.0
 offset_top = -611.0
 offset_right = 1554.0
 offset_bottom = 796.0
-color = Color(0.3180198, 0.31801978, 0.31801975, 1)
+color = Color(0.30433655, 0.42086676, 0.53587115, 1)
 
 [node name="MenuButton" type="Button" parent="." unique_id=906162230]
 visibility_layer = 512
-z_index = 16
+z_index = 30
 layout_mode = 0
 offset_left = 113.0
 offset_top = 352.0
@@ -43,3 +42,47 @@ offset_right = 576.0
 offset_bottom = 560.0
 theme_override_font_sizes/font_size = 100
 text = "Start"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1749824082]
+z_index = 26
+layout_mode = 0
+offset_left = -667.0
+offset_top = 341.0
+offset_right = -341.0
+offset_bottom = 667.0
+rotation = -0.17439401
+texture = ExtResource("1_158mb")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1253656343]
+z_index = 26
+layout_mode = 0
+offset_left = 1159.0
+offset_top = 396.0
+offset_right = 1485.0
+offset_bottom = 722.0
+rotation = 0.1489692
+texture = ExtResource("2_wwsa2")
+expand_mode = 1
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=768677046]
+z_index = 26
+layout_mode = 0
+offset_left = 1042.0001
+offset_top = 4.0
+offset_right = 1368.0001
+offset_bottom = 330.0
+rotation = -0.100716874
+texture = ExtResource("3_jsrd8")
+expand_mode = 1
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=648707827]
+z_index = 26
+layout_mode = 0
+offset_left = -455.00006
+offset_top = -68.00001
+offset_right = -129.00006
+offset_bottom = 258.0
+rotation = 0.05155489
+texture = ExtResource("4_wbdvm")
+expand_mode = 1

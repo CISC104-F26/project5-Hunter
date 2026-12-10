@@ -31,64 +31,64 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("interact") and player_at and button_1 and button_2 and button_3 and button_4:
 		print("interacted")
 		$"../../Player".position = Vector2(target_location)
 
 
-func _on_body_entered(body: Node2D) -> void:
+func _on_body_entered(_body: Node2D) -> void:
 	player_at = true
-	target_location = Vector2(2554,-1641)
+	target_location = Vector2(-4085,-4015)
 	if button_1 and button_2 and button_3 and button_4:
 		$InteractPrompt.mesh.text = "press E to enter"
 		$InteractPrompt.show()
 	else:
 		$InteractPrompt.mesh.text = "You need " + str(total_buttons) + " more buttons"
 		$InteractPrompt.show()
-func _on_body_exited(body: Node2D) -> void:
+func _on_body_exited(_body: Node2D) -> void:
 	player_at = false
 	$InteractPrompt.hide()
 	
 
 # Buttons
-func _on_button_1_body_entered(body: Node2D) -> void:
+func _on_button_1_body_entered(_body: Node2D) -> void:
 	if not button_1:
 		button_1 = true
 		button_get()
 		collection_tween()
 		$"../../Meshes/ButtonCounter1".modulate = Color(0.0, 0.754, 0.0, 1.0)
-func _on_button_2_body_entered(body: Node2D) -> void:
+func _on_button_2_body_entered(_body: Node2D) -> void:
 	if not button_2:
 		button_2 = true
 		button_get()
 		collection_tween()
 		$"../../Meshes/ButtonCounter2".modulate = Color(0.0, 0.754, 0.0, 1.0)
-func _on_button_3_body_entered(body: Node2D) -> void:
+func _on_button_3_body_entered(_body: Node2D) -> void:
 	if not button_3:
 		button_3 = true
 		button_get()
 		collection_tween()
 		$"../../Meshes/ButtonCounter3".modulate = Color(0.0, 0.754, 0.0, 1.0)
-func _on_button_4_body_entered(body: Node2D) -> void:
+func _on_button_4_body_entered(_body: Node2D) -> void:
 	if not button_4:
 		button_4 = true
 		button_get()
 		collection_tween()
 		$"../../Meshes/ButtonCounter4".modulate = Color(0.0, 0.754, 0.0, 1.0)
-func _on_button_5_body_entered(body: Node2D) -> void:
+func _on_button_5_body_entered(_body: Node2D) -> void:
 	if not button_5:
 		button_5 = true
 		button_get()
 		collection_tween()
 		$"../../Meshes/ButtonCounter5".modulate = Color(0.0, 0.754, 0.0, 1.0)
-func _on_button_6_body_entered(body: Node2D) -> void:
+func _on_button_6_body_entered(_body: Node2D) -> void:
 	if not button_6:
 		button_6 = true
 		button_get()
 		collection_tween()
 		$"../../Meshes/ButtonCounter6".modulate = Color(0.0, 0.754, 0.0, 1.0)
-func _on_button_7_body_entered(body: Node2D) -> void:
+func _on_button_7_body_entered(_body: Node2D) -> void:
 	if not button_7:
 		button_7 = true
 		button_get()

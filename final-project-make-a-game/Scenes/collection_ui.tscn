@@ -9,6 +9,7 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="CollectionUIBox" type="ColorRect" parent="." unique_id=385094206]
+z_index = 30
 layout_mode = 0
 offset_left = 1199.0
 offset_top = 368.0
@@ -17,6 +18,7 @@ offset_bottom = 495.0
 color = Color(0, 0, 0, 0.39215687)
 
 [node name="CollectionUIText" type="RichTextLabel" parent="CollectionUIBox" unique_id=693430409]
+z_index = 30
 layout_mode = 0
 offset_right = 403.0
 offset_bottom = 127.0

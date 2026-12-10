@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://b2h0qlckvk5k7"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_ra2i3"]
+
+[node name="House" type="Node2D" unique_id=509343917]
+
+[node name="Base" type="MeshInstance2D" parent="." unique_id=1570767616]
+modulate = Color(0.64897215, 0.3954064, 0.38230947, 1)
+z_index = -1
+position = Vector2(1892.875, 495.5)
+scale = Vector2(275.7501, 278.99997)
+mesh = SubResource("BoxMesh_ra2i3")
+
+[node name="Door" type="MeshInstance2D" parent="." unique_id=565010214]
+modulate = Color(0, 0, 0, 1)
+z_index = -1
+position = Vector2(1890.5, 565)
+scale = Vector2(113.00001, 140)
+mesh = SubResource("BoxMesh_ra2i3")
+
+[node name="Window" type="MeshInstance2D" parent="." unique_id=829302878]
+modulate = Color(0.5729883, 0.5729883, 0.5729883, 1)
+z_index = -1
+position = Vector2(1811.9999, 417.99997)
+scale = Vector2(66.749954, 66.749954)
+mesh = SubResource("BoxMesh_ra2i3")
+
+[node name="Window2" type="MeshInstance2D" parent="." unique_id=1302416965]
+modulate = Color(0.5729883, 0.5729883, 0.5729883, 1)
+z_index = -1
+position = Vector2(1968.9999, 417.99997)
+scale = Vector2(66.749954, 66.749954)
+mesh = SubResource("BoxMesh_ra2i3")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1106120980]
+z_index = -1
+position = Vector2(-470.99997, 91.00001)
+scale = Vector2(1.25, 0.7619048)
+color = Color(0.4045111, 0.40451115, 0.4045111, 1)
+polygon = PackedVector2Array(1755, 356, 2031, 356, 1883, 251)

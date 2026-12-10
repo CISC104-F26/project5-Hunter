@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://8u08r54j4wu7"]
 
 [node name="GameUi" type="Control" unique_id=935865849]
+z_index = 10
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -8,48 +9,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CornerBoxes" type="Control" parent="." unique_id=1421583163]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="TopLeft" type="ColorRect" parent="CornerBoxes" unique_id=1041587716]
-layout_mode = 0
-offset_left = -1152.0
-offset_top = -648.0
-offset_right = -1034.0
-offset_bottom = -530.0
-color = Color(1, 1, 1, 0.06666667)
-
-[node name="TopRight" type="ColorRect" parent="CornerBoxes" unique_id=1924072088]
-layout_mode = 0
-offset_left = 1034.0
-offset_top = -648.0
-offset_right = 1152.0
-offset_bottom = -530.0
-color = Color(1, 1, 1, 0.06666667)
-
-[node name="BottomLeft" type="ColorRect" parent="CornerBoxes" unique_id=575572470]
-layout_mode = 0
-offset_left = -1152.0
-offset_top = 530.0
-offset_right = -1034.0
-offset_bottom = 648.0
-mouse_filter = 1
-color = Color(1, 1, 1, 0.06666667)
-
-[node name="BottomRight" type="ColorRect" parent="CornerBoxes" unique_id=1335088797]
-layout_mode = 0
-offset_left = 1034.0
-offset_top = 530.0
-offset_right = 1152.0
-offset_bottom = 648.0
-color = Color(1, 1, 1, 0.06666667)
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1617186762]
+z_index = 10
 zoom = Vector2(0.5, 0.5)
 
 [node name="IndexButton" type="Button" parent="." unique_id=974243128]
+z_index = 10
 layout_mode = 0
 offset_left = -197.0
 offset_top = 511.0
@@ -58,6 +23,7 @@ offset_bottom = 635.0
 theme_override_font_sizes/font_size = 80
 
 [node name="IndexButtonLabel" type="RichTextLabel" parent="IndexButton" unique_id=2128340544]
+z_index = 5
 layout_mode = 0
 offset_right = 394.0
 offset_bottom = 124.0
@@ -69,6 +35,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="LineEdit" type="LineEdit" parent="." unique_id=981712906]
+z_index = 10
 layout_mode = 0
 offset_left = -1139.0
 offset_top = 572.0
@@ -79,6 +46,7 @@ theme_override_font_sizes/font_size = 40
 placeholder_text = "Enter Codes Here..."
 
 [node name="CaseWarning" type="RichTextLabel" parent="LineEdit" unique_id=970632956]
+z_index = 10
 layout_mode = 0
 offset_left = 82.0
 offset_top = -54.0
@@ -89,6 +57,7 @@ text = "Case Sensitive"
 horizontal_alignment = 1
 
 [node name="UIProgress" type="Label" parent="." unique_id=1580013718]
+z_index = 10
 layout_mode = 0
 offset_left = 946.0
 offset_top = 526.0

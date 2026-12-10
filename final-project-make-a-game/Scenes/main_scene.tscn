@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bu8ppkrot11wm"]
 
 [ext_resource type="Script" uid="uid://hnfubwooqarq" path="res://Scripts/player.gd" id="1_2c62f"]
-[ext_resource type="Texture2D" uid="uid://cjvlkx0d4uk7f" path="res://Assets/icon.svg" id="2_gyfs4"]
+[ext_resource type="Texture2D" uid="uid://w4fnpyqlh2hc" path="res://Assets/noFilter.webp" id="2_oyb3p"]
 [ext_resource type="PackedScene" uid="uid://c8q280uhef2ib" path="res://Scenes/index.tscn" id="3_d5x1h"]
 [ext_resource type="Script" uid="uid://rdmvnp83mat1" path="res://Scripts/camera_2d.gd" id="3_hq1ik"]
 [ext_resource type="PackedScene" uid="uid://8u08r54j4wu7" path="res://Scenes/game_ui.tscn" id="5_8mm7a"]
@@ -9,12 +9,16 @@
 [ext_resource type="PackedScene" uid="uid://ulcpfp7hk8qd" path="res://Scenes/menu.tscn" id="7_nfk4m"]
 [ext_resource type="PackedScene" uid="uid://cg0bkkko381wd" path="res://Scenes/collection_ui.tscn" id="8_7ycvg"]
 [ext_resource type="Texture2D" uid="uid://f1seh7u1dmj2" path="res://Assets/Rock Assets/Normanly Rock.svg" id="9_7ycvg"]
+[ext_resource type="PackedScene" uid="uid://b553u8vosogui" path="res://Scenes/rock_paper_scissors.tscn" id="9_oyb3p"]
 [ext_resource type="Texture2D" uid="uid://duyp4kll7ktl6" path="res://Assets/Rock Assets/Flipped Rock.svg" id="10_mai8y"]
 [ext_resource type="Script" uid="uid://bapc1r5mnnerb" path="res://Scripts/doors.gd" id="11_76v2p"]
 [ext_resource type="Texture2D" uid="uid://2tr4b6mdpgv1" path="res://Assets/Rock Assets/Rock The Rock Rockson.svg" id="11_drdnd"]
 [ext_resource type="Texture2D" uid="uid://cc0pfiuwugosh" path="res://Assets/Rock Assets/Speed Rock 4.svg" id="12_lhp3t"]
 [ext_resource type="FontFile" uid="uid://qpcqkt8vypxq" path="res://Assets/Font Assets/Rubik-Regular.ttf" id="13_ioaeq"]
 [ext_resource type="Script" uid="uid://bu2pnrogkgyu3" path="res://Scripts/button_door.gd" id="14_7ewk0"]
+[ext_resource type="Texture2D" uid="uid://dpp43wi1rsik2" path="res://Assets/Rock Assets/Rock Paper Scissors Rock.svg" id="14_oyb3p"]
+[ext_resource type="Texture2D" uid="uid://buc1yvq1o1qhy" path="res://Assets/Rock Assets/Rainbow Rock.svg" id="15_jvnna"]
+[ext_resource type="PackedScene" uid="uid://b2h0qlckvk5k7" path="res://Scenes/house.tscn" id="17_psl12"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ra2i3"]
 size = Vector2(128, 128)
@@ -37,17 +41,8 @@ size = Vector2(4350, 1157)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7d3c8"]
 size = Vector2(4896, 1777)
 
-[sub_resource type="TextMesh" id="TextMesh_5w0f0"]
-text = "evil as FUCK rock paper scissors"
-
-[sub_resource type="TextMesh" id="TextMesh_igw8g"]
-text = "speed run 3 jungus"
-
-[sub_resource type="TextMesh" id="TextMesh_ra2i3"]
-text = "EVIL PUZZZLE JANGUS"
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2qufo"]
-size = Vector2(134, 126.5)
+size = Vector2(134, 147.5)
 
 [sub_resource type="TextMesh" id="TextMesh_g4gaj"]
 text = "press E to enter"
@@ -59,10 +54,120 @@ text = "press E to enter"
 font = ExtResource("13_ioaeq")
 font_size = 20
 
-[sub_resource type="BoxMesh" id="BoxMesh_ra2i3"]
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m857p"]
 size = Vector2(4768, 65.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8q5v6"]
+size = Vector2(11.5, 11.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2qufo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ppfgf"]
+size = Vector2(11.5, 11.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x4ev2"]
+size = Vector2(11.5, 11.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8vy2h"]
+size = Vector2(11, 11)
+
+[sub_resource type="BoxMesh" id="BoxMesh_g4gaj"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_gfj8f"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_so8ax"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_yu1ej"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_yb0ja"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_g4gaj"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_t1ett"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_ju5bt"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_lhp3t"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_gnsmo"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_psl12"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_2ebs2"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_5w0f0"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_otjlk"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_v1fg3"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_wrtin"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_gnsmo"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_oyb3p"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_15kh8"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_psl12"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_2ebs2"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_8edxt"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_5oxhp"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_nt2eh"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_5cm5d"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_5bov3"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_xle81"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_s8qe6"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_b48ew"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_viu5a"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_b00ha"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_urcnp"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_rpyod"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_mplvr"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_m0uwk"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_p35vf"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_vggli"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_r0xgx"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_nrumr"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_kbbok"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_jvnna"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_mffef"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_2h5y0"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_y0lwx"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_igw8g"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_rlvbq"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_2v2b7"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_stxua"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_37jd4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_66tet"]
 size = Vector2(149.5, 11)
@@ -131,10 +236,16 @@ size = Vector2(13.990835, 155.88237)
 size = Vector2(113.30278, 122.35296)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ioaeq"]
-size = Vector2(37.25631, 110)
+size = Vector2(37.25631, 101.76471)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t1ett"]
+size = Vector2(39.220196, 19.411774)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5oxhp"]
-size = Vector2(28.153687, 111.17647)
+size = Vector2(28.153687, 101.176476)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ju5bt"]
+size = Vector2(30.146225, 18.823524)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vggli"]
 size = Vector2(44.495434, 12.058819)
@@ -231,8 +342,23 @@ size = Vector2(281, 126)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yu1ej"]
 size = Vector2(1521.25, 217)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t7a47"]
+size = Vector2(304, 929)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kbowp"]
+size = Vector2(120, 429)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_so8ax"]
-size = Vector2(1521.25, 64.5)
+size = Vector2(1658, 64.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vj721"]
+size = Vector2(1680, 64.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_shimw"]
+size = Vector2(71, 549.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eremo"]
+size = Vector2(71, 549.25)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m1efj"]
 size = Vector2(71.45643, 20)
@@ -261,33 +387,24 @@ size = Vector2(14.220194, 16.470592)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_igw8g"]
 size = Vector2(5.9998603, 7.2794113)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_8q5v6"]
-size = Vector2(97, 87)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iub26"]
+size = Vector2(25, 580)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ppfgf"]
-size = Vector2(97, 87)
+[sub_resource type="BoxMesh" id="BoxMesh_a5s0c"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_x4ev2"]
-size = Vector2(97, 87)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6m728"]
+size = Vector2(23, 525)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_8vy2h"]
-size = Vector2(97, 87)
+[sub_resource type="BoxMesh" id="BoxMesh_4liu5"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_g4gaj"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mmt5b"]
+size = Vector2(21.5, 520)
 
-[sub_resource type="SphereMesh" id="SphereMesh_g4gaj"]
+[sub_resource type="BoxMesh" id="BoxMesh_wcjoi"]
 
-[sub_resource type="SphereMesh" id="SphereMesh_t1ett"]
-
-[sub_resource type="SphereMesh" id="SphereMesh_ju5bt"]
-
-[sub_resource type="SphereMesh" id="SphereMesh_lhp3t"]
-
-[sub_resource type="SphereMesh" id="SphereMesh_gnsmo"]
-
-[sub_resource type="SphereMesh" id="SphereMesh_psl12"]
-
-[sub_resource type="SphereMesh" id="SphereMesh_2ebs2"]
+[sub_resource type="TextMesh" id="TextMesh_ra2i3"]
+text = "@ ( !$ & @! !(
+numbers to letters"
 
 [node name="Node2D" type="Node2D" unique_id=236159428]
 
@@ -297,8 +414,9 @@ collision_layer = 7
 script = ExtResource("1_2c62f")
 
 [node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=1784517068]
-position = Vector2(0, 208)
-texture = ExtResource("2_gyfs4")
+position = Vector2(0.24999046, 208.25)
+scale = Vector2(0.30357143, 0.30357143)
+texture = ExtResource("2_oyb3p")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1502946256]
 position = Vector2(0, 208)
@@ -318,23 +436,14 @@ offset_bottom = 1.3240051
 
 [node name="GameUi" parent="Player" unique_id=935865849 instance=ExtResource("5_8mm7a")]
 
-[node name="TopLeft" parent="Player/GameUi/CornerBoxes" parent_id_path=PackedInt32Array(935865849, 1421583163) index="0" unique_id=1041587716]
-mouse_filter = 1
-
-[node name="TopRight" parent="Player/GameUi/CornerBoxes" parent_id_path=PackedInt32Array(935865849, 1421583163) index="1" unique_id=1924072088]
-mouse_filter = 1
-
-[node name="BottomRight" parent="Player/GameUi/CornerBoxes" parent_id_path=PackedInt32Array(935865849, 1421583163) index="3" unique_id=1335088797]
-mouse_filter = 1
-
-[node name="IndexButton" parent="Player/GameUi" index="2" unique_id=974243128]
+[node name="IndexButton" parent="Player/GameUi" index="1" unique_id=974243128]
 toggle_mode = true
 action_mode = 0
 
 [node name="CaseWarning" parent="Player/GameUi/LineEdit" parent_id_path=PackedInt32Array(935865849, 981712906) index="0" unique_id=970632956]
 visible = false
 
-[node name="UIProgress" parent="Player/GameUi" index="4" unique_id=1580013718]
+[node name="UIProgress" parent="Player/GameUi" index="3" unique_id=1580013718]
 script = ExtResource("6_66tet")
 
 [node name="Menu" parent="Player" unique_id=391373488 instance=ExtResource("7_nfk4m")]
@@ -344,13 +453,13 @@ offset_top = -90.0
 offset_right = -331.0
 offset_bottom = -90.0
 
-[node name="Camera2D" parent="Player/Menu" index="1" unique_id=354404124]
-visible = true
-
 [node name="CollectionUI" parent="Player" unique_id=546031587 instance=ExtResource("8_7ycvg")]
 
 [node name="CollectionUIBox" parent="Player/CollectionUI" index="0" unique_id=385094206]
 z_index = 25
+
+[node name="RockPaperScissors" parent="Player" unique_id=1715227862 instance=ExtResource("9_oyb3p")]
+visible = false
 
 [node name="RockFolder" type="Node" parent="." unique_id=224595764]
 
@@ -402,6 +511,30 @@ texture = ExtResource("12_lhp3t")
 position = Vector2(-2386, -835.5)
 shape = SubResource("RectangleShape2D_yposb")
 
+[node name="RockPaperScissorsRock" type="Area2D" parent="RockFolder" unique_id=483589461]
+position = Vector2(3723, -839)
+
+[node name="Sprite2D" type="Sprite2D" parent="RockFolder/RockPaperScissorsRock" unique_id=68827150]
+position = Vector2(-2363.5, -2031)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14_oyb3p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RockFolder/RockPaperScissorsRock" unique_id=1323586987]
+position = Vector2(-2363.5, -2031.5)
+shape = SubResource("RectangleShape2D_yposb")
+
+[node name="Rainbow Rock" type="Area2D" parent="RockFolder" unique_id=1635066159]
+position = Vector2(-779, -3072)
+
+[node name="Sprite2D" type="Sprite2D" parent="RockFolder/Rainbow Rock" unique_id=292947011]
+position = Vector2(-2386, -835)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("15_jvnna")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RockFolder/Rainbow Rock" unique_id=466420068]
+position = Vector2(-2386, -835.5)
+shape = SubResource("RectangleShape2D_yposb")
+
 [node name="SpeedBooster" type="Area2D" parent="." unique_id=835472577]
 collision_layer = 2
 collision_mask = 2
@@ -416,23 +549,6 @@ position = Vector2(-4951, 305.5)
 shape = SubResource("RectangleShape2D_7d3c8")
 debug_color = Color(0.654902, 0.5176471, 0, 0.14901961)
 
-[node name="TemporaryText" type="Node" parent="." unique_id=199930244]
-
-[node name="MeshInstance2D4" type="MeshInstance2D" parent="TemporaryText" unique_id=1558190183]
-position = Vector2(1887.43, -1703.6726)
-scale = Vector2(313.80737, -1063.5476)
-mesh = SubResource("TextMesh_5w0f0")
-
-[node name="MeshInstance2D3" type="MeshInstance2D" parent="TemporaryText" unique_id=1433378405]
-position = Vector2(-2245, 441)
-scale = Vector2(193.47496, -839.41315)
-mesh = SubResource("TextMesh_igw8g")
-
-[node name="MeshInstance2D2" type="MeshInstance2D" parent="TemporaryText" unique_id=948176221]
-position = Vector2(-581, 1588)
-scale = Vector2(193.47496, -839.41315)
-mesh = SubResource("TextMesh_ra2i3")
-
 [node name="Doors" type="Node" parent="." unique_id=193626737]
 script = ExtResource("11_76v2p")
 
@@ -442,11 +558,43 @@ collision_layer = 2
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Doors/BingusDoor" unique_id=1886445653]
-position = Vector2(1890, 570.75)
+position = Vector2(1890, 581.25)
 shape = SubResource("RectangleShape2D_2qufo")
 debug_color = Color(0.5420759, 0.52112585, 0.61593133, 0.41960785)
 
 [node name="InteractPrompt" type="MeshInstance2D" parent="Doors/BingusDoor" unique_id=1813170424]
+visible = false
+position = Vector2(1889.9999, 444.9474)
+scale = Vector2(289.40237, -336.84213)
+mesh = SubResource("TextMesh_g4gaj")
+
+[node name="BingusDoorReturn" type="Area2D" parent="Doors" unique_id=488665553]
+position = Vector2(709, -3414)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Doors/BingusDoorReturn" unique_id=396492524]
+position = Vector2(1890, 581.25)
+shape = SubResource("RectangleShape2D_2qufo")
+debug_color = Color(0.5420759, 0.52112585, 0.61593133, 0.41960785)
+
+[node name="InteractPrompt" type="MeshInstance2D" parent="Doors/BingusDoorReturn" unique_id=1521929654]
+visible = false
+position = Vector2(1889.9999, 444.9474)
+scale = Vector2(289.40237, -336.84213)
+mesh = SubResource("TextMesh_g4gaj")
+
+[node name="ButtonDoorReturn" type="Area2D" parent="Doors" unique_id=1231113441]
+position = Vector2(-4796, -4454)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Doors/ButtonDoorReturn" unique_id=959011422]
+position = Vector2(1890, 581.25)
+shape = SubResource("RectangleShape2D_2qufo")
+debug_color = Color(0.5420759, 0.52112585, 0.61593133, 0.41960785)
+
+[node name="InteractPrompt" type="MeshInstance2D" parent="Doors/ButtonDoorReturn" unique_id=610794662]
 visible = false
 position = Vector2(1889.9999, 444.9474)
 scale = Vector2(289.40237, -336.84213)
@@ -465,16 +613,12 @@ debug_color = Color(0.5420759, 0.52112585, 0.61593133, 0.41960785)
 
 [node name="InteractPrompt" type="MeshInstance2D" parent="Doors/ButtonDoor" unique_id=545894964]
 visible = false
-position = Vector2(1889.9999, 444.9474)
+position = Vector2(1963, 366.99997)
 scale = Vector2(289.40237, -336.84213)
 mesh = SubResource("TextMesh_7ewk0")
 
-[node name="TEMPTELEPORT" type="MeshInstance2D" parent="." unique_id=444261955]
-position = Vector2(2575, -1669)
-scale = Vector2(13.5, 13.500069)
-mesh = SubResource("BoxMesh_ra2i3")
-
 [node name="SpeedRunLava" type="Area2D" parent="." unique_id=940890608]
+position = Vector2(0, -423)
 collision_layer = 4
 collision_mask = 4
 
@@ -482,6 +626,794 @@ collision_mask = 4
 position = Vector2(-4795, 1111.25)
 shape = SubResource("RectangleShape2D_m857p")
 debug_color = Color(0.7666116, 0, 0.030845651, 0.41960785)
+
+[node name="Buttons" type="Node" parent="." unique_id=1245668821]
+
+[node name="Button1" type="Area2D" parent="Buttons" unique_id=864854228]
+position = Vector2(90, -191)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button1" unique_id=1029655720]
+position = Vector2(-1337, 561)
+shape = SubResource("RectangleShape2D_8q5v6")
+debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Buttons/Button1" unique_id=458775961]
+modulate = Color(0.7254902, 0, 0, 1)
+position = Vector2(-1337, 561)
+scale = Vector2(11.250137, 11.5)
+mesh = SubResource("BoxMesh_2qufo")
+
+[node name="Button2" type="Area2D" parent="Buttons" unique_id=1655107932]
+position = Vector2(-187, 1341)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button2" unique_id=1090528999]
+position = Vector2(-1500, 547)
+shape = SubResource("RectangleShape2D_ppfgf")
+debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Buttons/Button2" unique_id=1999393225]
+modulate = Color(0.84705883, 0.47843137, 0, 1)
+position = Vector2(-1500, 547)
+scale = Vector2(11.250137, 11.5)
+mesh = SubResource("BoxMesh_2qufo")
+
+[node name="Button3" type="Area2D" parent="Buttons" unique_id=50701490]
+position = Vector2(-1830, -896)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button3" unique_id=706621179]
+position = Vector2(-1597, 543)
+shape = SubResource("RectangleShape2D_x4ev2")
+debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Buttons/Button3" unique_id=936501615]
+modulate = Color(1, 0.7921569, 0.15294118, 1)
+position = Vector2(-1597, 543)
+scale = Vector2(11.250137, 11.5)
+mesh = SubResource("BoxMesh_2qufo")
+
+[node name="Button4" type="Area2D" parent="Buttons" unique_id=1513974174]
+position = Vector2(-2171, 80)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button4" unique_id=1469204544]
+position = Vector2(-1667, 557)
+shape = SubResource("RectangleShape2D_8vy2h")
+debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Buttons/Button4" unique_id=471749839]
+modulate = Color(0.43529412, 0.7294118, 0, 1)
+position = Vector2(-1667, 557.00006)
+scale = Vector2(11.250137, 11.5)
+mesh = SubResource("BoxMesh_2qufo")
+
+[node name="Button5" type="Area2D" parent="Buttons" unique_id=1270168661]
+position = Vector2(507, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button5" unique_id=416398593]
+position = Vector2(-1751.3751, 1394.75)
+shape = SubResource("RectangleShape2D_8vy2h")
+debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Buttons/Button5" unique_id=132302253]
+modulate = Color(0, 0.6862745, 0.85490197, 1)
+position = Vector2(-1751.3749, 1394.75)
+scale = Vector2(11.250137, 11.5)
+mesh = SubResource("BoxMesh_2qufo")
+
+[node name="Button6" type="Area2D" parent="Buttons" unique_id=1016051259]
+position = Vector2(507, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button6" unique_id=299111408]
+position = Vector2(161, 619)
+shape = SubResource("RectangleShape2D_8vy2h")
+debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Buttons/Button6" unique_id=60977232]
+modulate = Color(0.7372549, 0.2627451, 1, 1)
+position = Vector2(160.99997, 619.00006)
+scale = Vector2(11.250137, 11.5)
+mesh = SubResource("BoxMesh_2qufo")
+
+[node name="Button7" type="Area2D" parent="Buttons" unique_id=160970633]
+position = Vector2(507, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button7" unique_id=941479029]
+position = Vector2(1895.5, 143.5)
+shape = SubResource("RectangleShape2D_8vy2h")
+debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Buttons/Button7" unique_id=308119125]
+modulate = Color(1, 0.24313726, 0.77254903, 1)
+position = Vector2(1895.3751, 144)
+scale = Vector2(11.250137, 11.5)
+mesh = SubResource("BoxMesh_2qufo")
+
+[node name="Meshes" type="Node" parent="." unique_id=617403420]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Meshes" unique_id=1761030659]
+modulate = Color(0.46618086, 0.4661808, 0.4661808, 1)
+position = Vector2(-1375, 106)
+scale = Vector2(389.99997, 57.999996)
+mesh = SubResource("BoxMesh_g4gaj")
+
+[node name="MeshInstance2D19" type="MeshInstance2D" parent="Meshes" unique_id=26763713]
+modulate = Color(0.46618086, 0.4661808, 0.4661808, 1)
+position = Vector2(14.500002, 208.5)
+scale = Vector2(125, 40.999996)
+mesh = SubResource("BoxMesh_g4gaj")
+
+[node name="MeshInstance2D20" type="MeshInstance2D" parent="Meshes" unique_id=87245292]
+modulate = Color(0.46618086, 0.4661808, 0.4661808, 1)
+position = Vector2(259.25, 212.25)
+scale = Vector2(92.500015, 24.499994)
+mesh = SubResource("BoxMesh_g4gaj")
+
+[node name="MeshInstance2D21" type="MeshInstance2D" parent="Meshes" unique_id=233425913]
+modulate = Color(0.46618086, 0.4661808, 0.4661808, 1)
+position = Vector2(232.875, 111)
+scale = Vector2(40.25002, 179.99998)
+mesh = SubResource("BoxMesh_g4gaj")
+
+[node name="MeshInstance2D22" type="MeshInstance2D" parent="Meshes" unique_id=1570273388]
+modulate = Color(0.46618086, 0.4661808, 0.4661808, 1)
+position = Vector2(574.9375, 83)
+scale = Vector2(124.125015, 56.00001)
+mesh = SubResource("BoxMesh_g4gaj")
+
+[node name="MeshInstance2D23" type="MeshInstance2D" parent="Meshes" unique_id=1909737725]
+modulate = Color(0.46618086, 0.4661808, 0.4661808, 1)
+position = Vector2(507.96875, -225)
+scale = Vector2(206.06252, 259.99997)
+mesh = SubResource("BoxMesh_g4gaj")
+
+[node name="MeshInstance2D18" type="MeshInstance2D" parent="Meshes" unique_id=162682096]
+modulate = Color(0.6919302, 0, 0.031471446, 1)
+position = Vector2(-5082, 981.00006)
+scale = Vector2(3505.9998, 673)
+mesh = SubResource("BoxMesh_g4gaj")
+
+[node name="MeshInstance2D3" type="MeshInstance2D" parent="Meshes" unique_id=1425938216]
+modulate = Color(0.46618086, 0.4661808, 0.4661808, 1)
+position = Vector2(575, 622.5)
+scale = Vector2(174, 53)
+mesh = SubResource("BoxMesh_gfj8f")
+
+[node name="MeshInstance2D4" type="MeshInstance2D" parent="Meshes" unique_id=633470340]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-1560.7501, 678.375)
+scale = Vector2(83.500015, 11.249985)
+mesh = SubResource("BoxMesh_gfj8f")
+
+[node name="MeshInstance2D5" type="MeshInstance2D" parent="Meshes" unique_id=758041968]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-1577, 809)
+scale = Vector2(83.500015, 11.249985)
+mesh = SubResource("BoxMesh_so8ax")
+
+[node name="MeshInstance2D6" type="MeshInstance2D" parent="Meshes" unique_id=1975816464]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-1578, 951)
+scale = Vector2(83.500015, 11.249985)
+mesh = SubResource("BoxMesh_so8ax")
+
+[node name="MeshInstance2D7" type="MeshInstance2D" parent="Meshes" unique_id=1323351845]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-1601.1249, 1091)
+scale = Vector2(131.75005, 11.249985)
+mesh = SubResource("BoxMesh_so8ax")
+
+[node name="MeshInstance2D8" type="MeshInstance2D" parent="Meshes" unique_id=9379993]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-1601, 1233)
+scale = Vector2(131.75005, 11.249985)
+mesh = SubResource("BoxMesh_so8ax")
+
+[node name="MeshInstance2D9" type="MeshInstance2D" parent="Meshes" unique_id=1224164654]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-1601, 1362.0001)
+scale = Vector2(131.75005, 11.249985)
+mesh = SubResource("BoxMesh_so8ax")
+
+[node name="MeshInstance2D40" type="MeshInstance2D" parent="Meshes" unique_id=116625868]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-1150.4375, 448)
+scale = Vector2(82.875015, 11.249985)
+mesh = SubResource("BoxMesh_so8ax")
+
+[node name="MeshInstance2D10" type="MeshInstance2D" parent="Meshes" unique_id=1581369209]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-1615.5625, 1525)
+scale = Vector2(160.87494, 11.249985)
+mesh = SubResource("BoxMesh_so8ax")
+
+[node name="MeshInstance2D11" type="MeshInstance2D" parent="Meshes" unique_id=1767734407]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-1614.9999, 1678.9999)
+scale = Vector2(160.87494, 11.249985)
+mesh = SubResource("BoxMesh_so8ax")
+
+[node name="MeshInstance2D12" type="MeshInstance2D" parent="Meshes" unique_id=1789114514]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-1615.9999, 1820.9999)
+scale = Vector2(160.87494, 11.249985)
+mesh = SubResource("BoxMesh_so8ax")
+
+[node name="MeshInstance2D13" type="MeshInstance2D" parent="Meshes" unique_id=1487613321]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-224.21872, 407)
+scale = Vector2(150.43747, 11.249985)
+mesh = SubResource("BoxMesh_yu1ej")
+
+[node name="MeshInstance2D14" type="MeshInstance2D" parent="Meshes" unique_id=2068313393]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(685.99994, -101.00001)
+scale = Vector2(150.00003, 11.249985)
+mesh = SubResource("BoxMesh_yu1ej")
+
+[node name="MeshInstance2D15" type="MeshInstance2D" parent="Meshes" unique_id=2027357102]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-6239, -84.5)
+scale = Vector2(400, 27.00001)
+mesh = SubResource("BoxMesh_yu1ej")
+
+[node name="MeshInstance2D16" type="MeshInstance2D" parent="Meshes" unique_id=589056785]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-5131.75, -223.00002)
+scale = Vector2(925.5, 27.00001)
+mesh = SubResource("BoxMesh_yu1ej")
+
+[node name="MeshInstance2D17" type="MeshInstance2D" parent="Meshes" unique_id=976053899]
+modulate = Color(0.6587286, 0.5676305, 0.3416664, 1)
+position = Vector2(-4889.9995, -379)
+scale = Vector2(443.74988, 27.00001)
+mesh = SubResource("BoxMesh_yu1ej")
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="Meshes" unique_id=1360869033]
+modulate = Color(0.9934847, 0.80445784, 0, 1)
+position = Vector2(-2512, -30.999998)
+scale = Vector2(21.999924, 1279.9999)
+mesh = SubResource("BoxMesh_yb0ja")
+
+[node name="ButtonCounter1" type="MeshInstance2D" parent="Meshes" unique_id=2137797698]
+modulate = Color(0.7262233, 3.4172833e-06, 5.7756904e-07, 1)
+position = Vector2(-1542.0056, 105.01701)
+scale = Vector2(40.03402, 40.034023)
+mesh = SubResource("SphereMesh_g4gaj")
+
+[node name="ButtonCounter2" type="MeshInstance2D" parent="Meshes" unique_id=1553586619]
+modulate = Color(0.84813166, 0.48016566, 0, 1)
+position = Vector2(-1489.0055, 105.01701)
+scale = Vector2(40.03402, 40.034023)
+mesh = SubResource("SphereMesh_t1ett")
+
+[node name="ButtonCounter3" type="MeshInstance2D" parent="Meshes" unique_id=1826131998]
+modulate = Color(0.9999996, 0.7926173, 0.15353051, 1)
+position = Vector2(-1431.0055, 106.017006)
+scale = Vector2(40.03402, 40.034023)
+mesh = SubResource("SphereMesh_ju5bt")
+
+[node name="ButtonCounter4" type="MeshInstance2D" parent="Meshes" unique_id=566738919]
+modulate = Color(0.4369265, 0.72783625, 1.540184e-06, 1)
+position = Vector2(-1378.0055, 107.01701)
+scale = Vector2(40.03402, 40.034023)
+mesh = SubResource("SphereMesh_lhp3t")
+
+[node name="ButtonCounter5" type="MeshInstance2D" parent="Meshes" unique_id=1844386420]
+modulate = Color(0, 0.6874936, 0.8537282, 1)
+position = Vector2(-1323.0111, 107.03403)
+scale = Vector2(40.03402, 40.034023)
+mesh = SubResource("SphereMesh_gnsmo")
+
+[node name="ButtonCounter6" type="MeshInstance2D" parent="Meshes" unique_id=78997825]
+modulate = Color(0.7374538, 0.26135796, 0.99999994, 1)
+position = Vector2(-1265.0111, 108.03402)
+scale = Vector2(40.03402, 40.034023)
+mesh = SubResource("SphereMesh_psl12")
+
+[node name="ButtonCounter7" type="MeshInstance2D" parent="Meshes" unique_id=1613499398]
+modulate = Color(1, 0.24274257, 0.7728804, 1)
+position = Vector2(-1212.0111, 109.03403)
+scale = Vector2(40.03402, 40.034023)
+mesh = SubResource("SphereMesh_2ebs2")
+
+[node name="Door" type="MeshInstance2D" parent="Meshes" unique_id=1325589508]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(2598, -2819)
+scale = Vector2(113.00001, 140)
+mesh = SubResource("BoxMesh_5w0f0")
+
+[node name="Door3" type="MeshInstance2D" parent="Meshes" unique_id=1893604971]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-2908, -3859)
+scale = Vector2(113.00001, 140)
+mesh = SubResource("BoxMesh_5w0f0")
+
+[node name="MeshInstance2D24" type="MeshInstance2D" parent="Meshes" unique_id=1143160555]
+modulate = Color(0.36666188, 0.27298182, 0.15119568, 1)
+position = Vector2(2040, -2531.5)
+scale = Vector2(3990, 432.99997)
+mesh = SubResource("BoxMesh_otjlk")
+
+[node name="MeshInstance2D25" type="MeshInstance2D" parent="Meshes" unique_id=1482743356]
+modulate = Color(0.36666188, 0.27298182, 0.15119568, 1)
+position = Vector2(2066, -3524.5002)
+scale = Vector2(4028.0002, 510.99954)
+mesh = SubResource("BoxMesh_otjlk")
+
+[node name="MeshInstance2D26" type="MeshInstance2D" parent="Meshes" unique_id=756841386]
+modulate = Color(0.36666188, 0.27298182, 0.15119568, 1)
+position = Vector2(640, -3030.375)
+scale = Vector2(1190, 604.74976)
+mesh = SubResource("BoxMesh_otjlk")
+
+[node name="MeshInstance2D27" type="MeshInstance2D" parent="Meshes" unique_id=1256437029]
+modulate = Color(0.36666188, 0.27298182, 0.15119568, 1)
+position = Vector2(3440.5, -2996.0002)
+scale = Vector2(1247.0001, 604.74976)
+mesh = SubResource("BoxMesh_otjlk")
+
+[node name="MeshInstance2D28" type="MeshInstance2D" parent="Meshes" unique_id=1563885918]
+modulate = Color(0.47558928, 0.3630933, 0.21192008, 1)
+z_index = -1
+position = Vector2(2018.1251, -3000)
+scale = Vector2(1828.2502, 604.74976)
+mesh = SubResource("BoxMesh_v1fg3")
+
+[node name="MeshInstance2D29" type="MeshInstance2D" parent="Meshes" unique_id=1093442849]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-3459, -3571.5)
+scale = Vector2(3990, 432.99997)
+mesh = SubResource("BoxMesh_otjlk")
+
+[node name="MeshInstance2D30" type="MeshInstance2D" parent="Meshes" unique_id=1494696710]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-3432.999, -4564.5)
+scale = Vector2(4028.0002, 510.99954)
+mesh = SubResource("BoxMesh_otjlk")
+
+[node name="MeshInstance2D31" type="MeshInstance2D" parent="Meshes" unique_id=1277544887]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-4858.9995, -4070.375)
+scale = Vector2(1190, 604.74976)
+mesh = SubResource("BoxMesh_otjlk")
+
+[node name="MeshInstance2D32" type="MeshInstance2D" parent="Meshes" unique_id=574636621]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-2058.4995, -4036.0002)
+scale = Vector2(1247.0001, 604.74976)
+mesh = SubResource("BoxMesh_otjlk")
+
+[node name="MeshInstance2D33" type="MeshInstance2D" parent="Meshes" unique_id=1675873443]
+modulate = Color(0.77905786, 0.12081992, 0, 1)
+z_index = -1
+position = Vector2(-4218.5, -4040)
+scale = Vector2(352.99976, 604.74976)
+mesh = SubResource("BoxMesh_v1fg3")
+
+[node name="MeshInstance2D34" type="MeshInstance2D" parent="Meshes" unique_id=440191786]
+modulate = Color(0.6671096, 0.30579367, 3.85046e-07, 1)
+z_index = -1
+position = Vector2(-3873, -4034)
+scale = Vector2(352.99976, 604.74976)
+mesh = SubResource("BoxMesh_v1fg3")
+
+[node name="MeshInstance2D35" type="MeshInstance2D" parent="Meshes" unique_id=1979821968]
+modulate = Color(0.7190853, 0.5103138, 3.85046e-07, 1)
+z_index = -1
+position = Vector2(-3656.0002, -4030.9998)
+scale = Vector2(352.99976, 604.74976)
+mesh = SubResource("BoxMesh_v1fg3")
+
+[node name="MeshInstance2D36" type="MeshInstance2D" parent="Meshes" unique_id=599832677]
+modulate = Color(0.33823347, 0.6428324, 0, 1)
+z_index = -1
+position = Vector2(-3452.0002, -4028)
+scale = Vector2(352.99976, 604.74976)
+mesh = SubResource("BoxMesh_v1fg3")
+
+[node name="MeshInstance2D37" type="MeshInstance2D" parent="Meshes" unique_id=950623366]
+modulate = Color(1.540184e-06, 0.61408496, 0.7466073, 1)
+z_index = -1
+position = Vector2(-3226, -4037)
+scale = Vector2(352.99976, 604.74976)
+mesh = SubResource("BoxMesh_v1fg3")
+
+[node name="MeshInstance2D38" type="MeshInstance2D" parent="Meshes" unique_id=1807885927]
+modulate = Color(0.5367448, 0.35870832, 1, 1)
+z_index = -1
+position = Vector2(-3006, -4043)
+scale = Vector2(352.99976, 604.74976)
+mesh = SubResource("BoxMesh_v1fg3")
+
+[node name="MeshInstance2D39" type="MeshInstance2D" parent="Meshes" unique_id=562895635]
+modulate = Color(0.8311679, 0.00050094485, 0.82272625, 1)
+z_index = -1
+position = Vector2(-2808, -4040)
+scale = Vector2(352.99976, 604.74976)
+mesh = SubResource("BoxMesh_v1fg3")
+
+[node name="Door2" type="MeshInstance2D" parent="Meshes" unique_id=2074974389]
+modulate = Color(0, 0, 0, 1)
+z_index = -1
+position = Vector2(-1380.0001, 251)
+scale = Vector2(113.00001, 140)
+mesh = SubResource("BoxMesh_wrtin")
+
+[node name="Grass" type="Node" parent="." unique_id=1940094638]
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="Grass" unique_id=672676372]
+modulate = Color(1.4679879e-06, 0.4622311, 0.050074264, 1)
+position = Vector2(811, 668)
+scale = Vector2(1654, 65.999985)
+mesh = SubResource("BoxMesh_gnsmo")
+
+[node name="MeshInstance2D8" type="MeshInstance2D" parent="Grass" unique_id=1662215599]
+modulate = Color(1.4679879e-06, 0.4622311, 0.050074264, 1)
+position = Vector2(1870.5, 485.5)
+scale = Vector2(64.99987, 133)
+mesh = SubResource("BoxMesh_gnsmo")
+
+[node name="MeshInstance2D7" type="MeshInstance2D" parent="Grass" unique_id=355522802]
+modulate = Color(1.4679879e-06, 0.4622311, 0.050074264, 1)
+position = Vector2(1738.5, 570)
+scale = Vector2(328.99988, 65.999985)
+mesh = SubResource("BoxMesh_gnsmo")
+
+[node name="MeshInstance2D9" type="MeshInstance2D" parent="Grass" unique_id=114676566]
+modulate = Color(1.4679879e-06, 0.4622311, 0.050074264, 1)
+position = Vector2(2982.7498, 452.00003)
+scale = Vector2(2288.5, 65.999985)
+mesh = SubResource("BoxMesh_gnsmo")
+
+[node name="MeshInstance2D6" type="MeshInstance2D" parent="Grass" unique_id=1896261024]
+modulate = Color(1.4679879e-06, 0.4622311, 0.050074264, 1)
+position = Vector2(1606, 589)
+scale = Vector2(64.00003, 104)
+mesh = SubResource("BoxMesh_gnsmo")
+
+[node name="MeshInstance2D4" type="MeshInstance2D" parent="Grass" unique_id=1661497501]
+modulate = Color(1.4679879e-06, 0.4622311, 0.050074264, 1)
+position = Vector2(-743.5, 643)
+scale = Vector2(471.00003, 65.999985)
+mesh = SubResource("BoxMesh_oyb3p")
+
+[node name="MeshInstance2D5" type="MeshInstance2D" parent="Grass" unique_id=2070037827]
+modulate = Color(1.4679879e-06, 0.4622311, 0.050074264, 1)
+position = Vector2(-1113, 684)
+scale = Vector2(396.00006, 65.999985)
+mesh = SubResource("BoxMesh_15kh8")
+
+[node name="MeshInstance2D3" type="MeshInstance2D" parent="Grass" unique_id=973665155]
+modulate = Color(1.4679879e-06, 0.4622311, 0.050074264, 1)
+position = Vector2(-260.50003, 601.5)
+scale = Vector2(623.00006, 69.00006)
+mesh = SubResource("BoxMesh_psl12")
+
+[node name="Dirt" type="Node" parent="." unique_id=132069862]
+
+[node name="MeshInstance2D4" type="MeshInstance2D" parent="Dirt" unique_id=691722773]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(315.99997, 945.75)
+scale = Vector2(3130, 544.50006)
+mesh = SubResource("BoxMesh_2ebs2")
+
+[node name="MeshInstance2D17" type="MeshInstance2D" parent="Dirt" unique_id=1402884113]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(2236.5, 931)
+scale = Vector2(1209.0001, 686.00006)
+mesh = SubResource("BoxMesh_2ebs2")
+
+[node name="MeshInstance2D18" type="MeshInstance2D" parent="Dirt" unique_id=534577730]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(2995.75, 805)
+scale = Vector2(2244.5, 686.00006)
+mesh = SubResource("BoxMesh_2ebs2")
+
+[node name="MeshInstance2D10" type="MeshInstance2D" parent="Dirt" unique_id=2006526367]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(137.99992, 1229)
+scale = Vector2(542.0001, 115.99995)
+mesh = SubResource("BoxMesh_8edxt")
+
+[node name="MeshInstance2D11" type="MeshInstance2D" parent="Dirt" unique_id=865309746]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(225, 1305.5)
+scale = Vector2(140.00003, 177.00006)
+mesh = SubResource("BoxMesh_5oxhp")
+
+[node name="MeshInstance2D12" type="MeshInstance2D" parent="Dirt" unique_id=109904710]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(1046, 1608.5)
+scale = Vector2(1524, 782.99994)
+mesh = SubResource("BoxMesh_nt2eh")
+
+[node name="MeshInstance2D13" type="MeshInstance2D" parent="Dirt" unique_id=574605101]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(-376.5002, 2148)
+scale = Vector2(3694.9998, 505.99994)
+mesh = SubResource("BoxMesh_5cm5d")
+
+[node name="MeshInstance2D16" type="MeshInstance2D" parent="Dirt" unique_id=1916293306]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(-2333, 1920.5)
+scale = Vector2(1278, 960.99994)
+mesh = SubResource("BoxMesh_5bov3")
+
+[node name="MeshInstance2D19" type="MeshInstance2D" parent="Dirt" unique_id=1026164400]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(-2314.5, 1220.75)
+scale = Vector2(1296.9999, 442.4999)
+mesh = SubResource("BoxMesh_5bov3")
+
+[node name="MeshInstance2D14" type="MeshInstance2D" parent="Dirt" unique_id=59743694]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(-695, 1911.5001)
+scale = Vector2(530, 95.00011)
+mesh = SubResource("BoxMesh_xle81")
+
+[node name="MeshInstance2D15" type="MeshInstance2D" parent="Dirt" unique_id=912318592]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(-60.499977, 1871.0001)
+scale = Vector2(743, 176.0001)
+mesh = SubResource("BoxMesh_s8qe6")
+
+[node name="MeshInstance2D9" type="MeshInstance2D" parent="Dirt" unique_id=482447772]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(-268.99994, 651)
+scale = Vector2(568.00006, 72.00002)
+mesh = SubResource("BoxMesh_b48ew")
+
+[node name="MeshInstance2D5" type="MeshInstance2D" parent="Dirt" unique_id=875324477]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(-1270.5, 848.75)
+scale = Vector2(47.000008, 350.50006)
+mesh = SubResource("BoxMesh_2ebs2")
+
+[node name="MeshInstance2D6" type="MeshInstance2D" parent="Dirt" unique_id=1458009298]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(-1181, 1305.5)
+scale = Vector2(135.99995, 187.00003)
+mesh = SubResource("BoxMesh_2ebs2")
+
+[node name="MeshInstance2D7" type="MeshInstance2D" parent="Dirt" unique_id=1005403598]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(-1016.5, 1336.5)
+scale = Vector2(193, 300.99997)
+mesh = SubResource("BoxMesh_2ebs2")
+
+[node name="MeshInstance2D8" type="MeshInstance2D" parent="Dirt" unique_id=1593028388]
+modulate = Color(0.3387861, 0.16926876, 0, 1)
+z_index = -1
+position = Vector2(-817.5, 1248.75)
+scale = Vector2(209, 122.49998)
+mesh = SubResource("BoxMesh_2ebs2")
+
+[node name="Rock" type="Node" parent="." unique_id=30300748]
+
+[node name="MeshInstance2D7" type="MeshInstance2D" parent="Rock" unique_id=314761012]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(-383.5, 364)
+scale = Vector2(167, 97.999954)
+mesh = SubResource("BoxMesh_viu5a")
+
+[node name="MeshInstance2D8" type="MeshInstance2D" parent="Rock" unique_id=903166334]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(-541, -680)
+scale = Vector2(166, 2054)
+mesh = SubResource("BoxMesh_b00ha")
+
+[node name="MeshInstance2D36" type="MeshInstance2D" parent="Rock" unique_id=1102737542]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(-1216, 391)
+scale = Vector2(47.999996, 138)
+mesh = SubResource("BoxMesh_b00ha")
+
+[node name="MeshInstance2D37" type="MeshInstance2D" parent="Rock" unique_id=867116947]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(-1394, 342.5)
+scale = Vector2(372, 41.000008)
+mesh = SubResource("BoxMesh_b00ha")
+
+[node name="MeshInstance2D34" type="MeshInstance2D" parent="Rock" unique_id=478634227]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(2871.5, 223)
+scale = Vector2(164.9998, 391.99997)
+mesh = SubResource("BoxMesh_b00ha")
+
+[node name="MeshInstance2D35" type="MeshInstance2D" parent="Rock" unique_id=235981283]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(3390.7502, -124.000046)
+scale = Vector2(1040.5001, 1086)
+mesh = SubResource("BoxMesh_b00ha")
+
+[node name="MeshInstance2D32" type="MeshInstance2D" parent="Rock" unique_id=1862123094]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(1110, -147)
+scale = Vector2(268, 49.999996)
+mesh = SubResource("BoxMesh_b00ha")
+
+[node name="MeshInstance2D33" type="MeshInstance2D" parent="Rock" unique_id=1821810956]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(1109, -88.5)
+scale = Vector2(178.00006, 69.00001)
+mesh = SubResource("BoxMesh_b00ha")
+
+[node name="MeshInstance2D9" type="MeshInstance2D" parent="Rock" unique_id=47135481]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(-698.00006, -433)
+scale = Vector2(162.00006, 954)
+mesh = SubResource("BoxMesh_urcnp")
+
+[node name="MeshInstance2D10" type="MeshInstance2D" parent="Rock" unique_id=2003131232]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(-947, -546)
+scale = Vector2(348.00003, 954)
+mesh = SubResource("BoxMesh_rpyod")
+
+[node name="MeshInstance2D11" type="MeshInstance2D" parent="Rock" unique_id=108568618]
+modulate = Color(0.33949596, 0.35095564, 0.34815618, 1)
+position = Vector2(-1128, -1175.9999)
+scale = Vector2(1163.9999, 2042)
+mesh = SubResource("BoxMesh_mplvr")
+
+[node name="MeshInstance2D16" type="MeshInstance2D" parent="Rock" unique_id=1903295880]
+modulate = Color(0.23307097, 0.23904413, 0.23904455, 1)
+z_index = -10
+position = Vector2(-4114, 158.00002)
+scale = Vector2(7126, 4167)
+mesh = SubResource("BoxMesh_m0uwk")
+
+[node name="MeshInstance2D38" type="MeshInstance2D" parent="Rock" unique_id=470834999]
+modulate = Color(0.3520578, 0.48590165, 0.6064191, 1)
+z_index = -50
+position = Vector2(-1171.5004, -2472.5005)
+scale = Vector2(29456.998, 18211)
+mesh = SubResource("BoxMesh_m0uwk")
+
+[node name="MeshInstance2D26" type="MeshInstance2D" parent="Rock" unique_id=171984938]
+modulate = Color(0.23307097, 0.23904413, 0.23904455, 1)
+z_index = -10
+position = Vector2(-731.99976, 1635.9999)
+scale = Vector2(2430.0007, 1211.9999)
+mesh = SubResource("BoxMesh_p35vf")
+
+[node name="MeshInstance2D12" type="MeshInstance2D" parent="Rock" unique_id=2062909163]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-1701.5, -1318.5)
+scale = Vector2(126.99994, 1756.9999)
+mesh = SubResource("BoxMesh_vggli")
+
+[node name="MeshInstance2D13" type="MeshInstance2D" parent="Rock" unique_id=1790028795]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-1774, -1656.25)
+scale = Vector2(126.99994, 1088.4999)
+mesh = SubResource("BoxMesh_r0xgx")
+
+[node name="MeshInstance2D14" type="MeshInstance2D" parent="Rock" unique_id=1531617192]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-2278, -1957.125)
+scale = Vector2(1021.99994, 1000.24994)
+mesh = SubResource("BoxMesh_nrumr")
+
+[node name="MeshInstance2D15" type="MeshInstance2D" parent="Rock" unique_id=1463223215]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-4955.5, -2059.625)
+scale = Vector2(6377, 795.25006)
+mesh = SubResource("BoxMesh_kbbok")
+
+[node name="MeshInstance2D6" type="MeshInstance2D" parent="Rock" unique_id=1366037785]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-1732.0001, 678)
+scale = Vector2(261.9999, 64)
+mesh = SubResource("BoxMesh_jvnna")
+
+[node name="MeshInstance2D17" type="MeshInstance2D" parent="Rock" unique_id=30695603]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-1741, 852)
+scale = Vector2(244.00006, 344)
+mesh = SubResource("BoxMesh_mffef")
+
+[node name="MeshInstance2D18" type="MeshInstance2D" parent="Rock" unique_id=1335972014]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-2571, 909.5)
+scale = Vector2(1534, 601.00006)
+mesh = SubResource("BoxMesh_mffef")
+
+[node name="MeshInstance2D19" type="MeshInstance2D" parent="Rock" unique_id=1396088985]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-3169.5, 607)
+scale = Vector2(337.00003, 181.99997)
+mesh = SubResource("BoxMesh_2h5y0")
+
+[node name="MeshInstance2D20" type="MeshInstance2D" parent="Rock" unique_id=1160844245]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-4014, 1116.9999)
+scale = Vector2(337.99988, 1391.9999)
+mesh = SubResource("BoxMesh_y0lwx")
+
+[node name="MeshInstance2D21" type="MeshInstance2D" parent="Rock" unique_id=202273504]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-4792.5, 1122)
+scale = Vector2(434.99988, 1546)
+mesh = SubResource("BoxMesh_igw8g")
+
+[node name="MeshInstance2D22" type="MeshInstance2D" parent="Rock" unique_id=1022427570]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-5887.5, 1077.5)
+scale = Vector2(371.00015, 1548.9999)
+mesh = SubResource("BoxMesh_rlvbq")
+
+[node name="MeshInstance2D23" type="MeshInstance2D" parent="Rock" unique_id=1125104127]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-6787, 1043)
+scale = Vector2(385.99994, 1700.0001)
+mesh = SubResource("BoxMesh_2v2b7")
+
+[node name="MeshInstance2D24" type="MeshInstance2D" parent="Rock" unique_id=435569746]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-7159.5, 949)
+scale = Vector2(389.0001, 1830)
+mesh = SubResource("BoxMesh_2v2b7")
+
+[node name="MeshInstance2D25" type="MeshInstance2D" parent="Rock" unique_id=1257251585]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-7845.4995, 323.00003)
+scale = Vector2(1056.9998, 2951.9998)
+mesh = SubResource("BoxMesh_2v2b7")
+
+[node name="MeshInstance2D27" type="MeshInstance2D" parent="Rock" unique_id=862048932]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-7740.4995, -1296.0001)
+scale = Vector2(1266.9991, 971.99994)
+mesh = SubResource("BoxMesh_stxua")
+
+[node name="MeshInstance2D29" type="MeshInstance2D" parent="Rock" unique_id=1512779924]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-4487.5, -300.5)
+scale = Vector2(361.00027, 183)
+mesh = SubResource("BoxMesh_stxua")
+
+[node name="MeshInstance2D30" type="MeshInstance2D" parent="Rock" unique_id=1823758228]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-3615, -429.25)
+scale = Vector2(361.00027, 183.49997)
+mesh = SubResource("BoxMesh_stxua")
+
+[node name="MeshInstance2D31" type="MeshInstance2D" parent="Rock" unique_id=1552100866]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-2712, -709)
+scale = Vector2(492.00015, 76.000015)
+mesh = SubResource("BoxMesh_stxua")
+
+[node name="MeshInstance2D28" type="MeshInstance2D" parent="Rock" unique_id=2114747441]
+modulate = Color(0.34117648, 0.34901962, 0.34901962, 1)
+position = Vector2(-7434.4995, -1519)
+scale = Vector2(1878.9988, 526)
+mesh = SubResource("BoxMesh_37jd4")
+
+[node name="Polygon2D" type="Polygon2D" parent="Rock" unique_id=654848551]
+color = Color(0.34117648, 0.34901962, 0.34901962, 1)
+polygon = PackedVector2Array(-3795, -521, -3434, -656, -3434, -521)
+
+[node name="Polygon2D2" type="Polygon2D" parent="Rock" unique_id=742146005]
+color = Color(0.34117648, 0.34901962, 0.34901962, 1)
+polygon = PackedVector2Array(-4575, 349, -5011, 349, -5011, 214)
 
 [node name="StaticBodyFolder" type="Node" parent="." unique_id=2091817908]
 
@@ -499,12 +1431,12 @@ shape = SubResource("RectangleShape2D_p35vf")
 one_way_collision = true
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBodyFolder/OnewayParts" unique_id=351619544]
-position = Vector2(-1226.875, 1081)
+position = Vector2(-1287, 1081)
 shape = SubResource("RectangleShape2D_psl12")
 one_way_collision = true
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBodyFolder/OnewayParts" unique_id=109897354]
-position = Vector2(-1227, 950)
+position = Vector2(-1271.125, 950)
 shape = SubResource("RectangleShape2D_gnsmo")
 one_way_collision = true
 
@@ -529,37 +1461,37 @@ shape = SubResource("RectangleShape2D_b00ha")
 one_way_collision = true
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBodyFolder/OnewayParts" unique_id=2113775896]
-position = Vector2(-1227.25, 1223)
+position = Vector2(-1287.375, 1223)
 shape = SubResource("RectangleShape2D_2ebs2")
 one_way_collision = true
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBodyFolder/OnewayParts" unique_id=969253419]
-position = Vector2(-1251, 1363)
+position = Vector2(-1311.125, 1363)
 shape = SubResource("RectangleShape2D_oyb3p")
 one_way_collision = true
 
 [node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBodyFolder/OnewayParts" unique_id=225197232]
-position = Vector2(-1251.6875, 1505)
+position = Vector2(-1311.8125, 1505)
 shape = SubResource("RectangleShape2D_jvnna")
 one_way_collision = true
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBodyFolder/OnewayParts" unique_id=1746614939]
-position = Vector2(-1251, 1634)
+position = Vector2(-1311.125, 1634)
 shape = SubResource("RectangleShape2D_b48ew")
 one_way_collision = true
 
 [node name="CollisionShape2D8" type="CollisionShape2D" parent="StaticBodyFolder/OnewayParts" unique_id=2026839591]
-position = Vector2(-1264.375, 1797)
+position = Vector2(-1324.5, 1797)
 shape = SubResource("RectangleShape2D_8edxt")
 one_way_collision = true
 
 [node name="CollisionShape2D9" type="CollisionShape2D" parent="StaticBodyFolder/OnewayParts" unique_id=436045957]
-position = Vector2(-1264.6875, 1951)
+position = Vector2(-1324.8125, 1951)
 shape = SubResource("RectangleShape2D_lhp3t")
 one_way_collision = true
 
 [node name="CollisionShape2D10" type="CollisionShape2D" parent="StaticBodyFolder/OnewayParts" unique_id=438614012]
-position = Vector2(-1264.875, 2093)
+position = Vector2(-1325, 2093)
 shape = SubResource("RectangleShape2D_7ewk0")
 one_way_collision = true
 
@@ -601,14 +1533,24 @@ scale = Vector2(8.719998, 3.3999994)
 shape = SubResource("RectangleShape2D_rxykl")
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=1272257924]
-position = Vector2(-1131.4375, 838)
+position = Vector2(-1131.4375, 852)
 scale = Vector2(8.719998, 3.3999994)
 shape = SubResource("RectangleShape2D_ioaeq")
 
+[node name="CollisionShape2D53" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=1117935766]
+position = Vector2(-1140, 684)
+scale = Vector2(8.719998, 3.3999994)
+shape = SubResource("RectangleShape2D_t1ett")
+
 [node name="CollisionShape2D10" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=1903734046]
-position = Vector2(-1681.125, 835)
+position = Vector2(-1741.25, 852)
 scale = Vector2(8.719998, 3.3999994)
 shape = SubResource("RectangleShape2D_5oxhp")
+
+[node name="CollisionShape2D54" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=775101146]
+position = Vector2(-1732.5625, 678)
+scale = Vector2(8.719998, 3.3999994)
+shape = SubResource("RectangleShape2D_ju5bt")
 
 [node name="CollisionShape2D18" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=1465770144]
 position = Vector2(-1386, 342.25003)
@@ -691,12 +1633,12 @@ scale = Vector2(8.719998, 3.3999994)
 shape = SubResource("RectangleShape2D_wrtin")
 
 [node name="CollisionShape2D11" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=251487203]
-position = Vector2(-1678.875, 1231.5)
+position = Vector2(-1739, 1231.5)
 scale = Vector2(8.719998, 3.3999994)
 shape = SubResource("RectangleShape2D_nt2eh")
 
 [node name="CollisionShape2D12" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=15920959]
-position = Vector2(-1705.875, 1668.5001)
+position = Vector2(-1766, 1668.5001)
 scale = Vector2(8.719998, 3.3999994)
 shape = SubResource("RectangleShape2D_nt2eh")
 
@@ -772,9 +1714,46 @@ shape = SubResource("RectangleShape2D_gfj8f")
 position = Vector2(2599, 527.5)
 shape = SubResource("RectangleShape2D_yu1ej")
 
+[node name="CollisionShape2D55" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=152050273]
+position = Vector2(3020, -8.5)
+shape = SubResource("RectangleShape2D_t7a47")
+
+[node name="CollisionShape2D56" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=1421658680]
+position = Vector2(2848, 241.5)
+rotation = 0.0033966012
+shape = SubResource("RectangleShape2D_kbowp")
+
 [node name="CollisionShape2D36" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=499415587]
-position = Vector2(1930.625, -1520.25)
+position = Vector2(2021.5, -2716.25)
 shape = SubResource("RectangleShape2D_so8ax")
+
+[node name="CollisionShape2D58" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=1257201901]
+position = Vector2(2021.5, -3301)
+shape = SubResource("RectangleShape2D_vj721")
+
+[node name="CollisionShape2D57" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=487253578]
+position = Vector2(1200, -3010.375)
+shape = SubResource("RectangleShape2D_shimw")
+
+[node name="CollisionShape2D59" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=62938978]
+position = Vector2(2851.5, -3005)
+shape = SubResource("RectangleShape2D_eremo")
+
+[node name="CollisionShape2D60" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=425980555]
+position = Vector2(-3477.4995, -3756.25)
+shape = SubResource("RectangleShape2D_so8ax")
+
+[node name="CollisionShape2D61" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=672051760]
+position = Vector2(-3477.4995, -4341)
+shape = SubResource("RectangleShape2D_vj721")
+
+[node name="CollisionShape2D62" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=883578291]
+position = Vector2(-4298.9995, -4050.375)
+shape = SubResource("RectangleShape2D_shimw")
+
+[node name="CollisionShape2D63" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=2101505093]
+position = Vector2(-2647.4995, -4045)
+shape = SubResource("RectangleShape2D_eremo")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBodyFolder/Parts" unique_id=730704343]
 position = Vector2(-260.44998, 601.00006)
@@ -831,111 +1810,64 @@ position = Vector2(-3460.0002, -547.00006)
 scale = Vector2(1.745135, 2.0158584)
 polygon = PackedVector2Array(15, 13, -52.813843, 13, -192.20947, 13, 15, -54)
 
-[node name="Buttons" type="Node" parent="." unique_id=1245668821]
+[node name="JailCell" type="StaticBody2D" parent="StaticBodyFolder" unique_id=2108582580]
 
-[node name="Button1" type="Area2D" parent="Buttons" unique_id=864854228]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBodyFolder/JailCell" unique_id=1250566630]
+position = Vector2(-290, 1495)
+shape = SubResource("RectangleShape2D_iub26")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button1" unique_id=1029655720]
-position = Vector2(-1686, 583)
-shape = SubResource("RectangleShape2D_8q5v6")
-debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBodyFolder/JailCell" unique_id=769993303]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(-297.375, 1500.375)
+scale = Vector2(6.750007, 565.24994)
+mesh = SubResource("BoxMesh_a5s0c")
 
-[node name="Button2" type="Area2D" parent="Buttons" unique_id=1655107932]
-position = Vector2(193, 14)
+[node name="MeshInstance2D3" type="MeshInstance2D" parent="StaticBodyFolder/JailCell/MeshInstance2D" unique_id=836679376]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(3.0185165, -0.0006635189)
+scale = Vector2(0.99999994, 0.99999994)
+mesh = SubResource("BoxMesh_a5s0c")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button2" unique_id=1090528999]
-position = Vector2(-1667, 557)
-shape = SubResource("RectangleShape2D_ppfgf")
-debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="StaticBodyFolder/JailCell/MeshInstance2D" unique_id=1317067585]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(1.5370331, -0.0006632805)
+scale = Vector2(0.99999994, 0.99999994)
+mesh = SubResource("BoxMesh_a5s0c")
 
-[node name="Button3" type="Area2D" parent="Buttons" unique_id=50701490]
-position = Vector2(359, 20)
+[node name="House" parent="." unique_id=509343917 instance=ExtResource("17_psl12")]
+position = Vector2(366, -214)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button3" unique_id=706621179]
-position = Vector2(-1667, 557)
-shape = SubResource("RectangleShape2D_x4ev2")
-debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+[node name="Area2D" type="Area2D" parent="." unique_id=176731005]
+collision_layer = 2
+collision_mask = 2
 
-[node name="Button4" type="Area2D" parent="Buttons" unique_id=1513974174]
-position = Vector2(507, 10)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1290406056]
+position = Vector2(1577, -3010.5)
+shape = SubResource("RectangleShape2D_6m728")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button4" unique_id=1469204544]
-position = Vector2(-1667, 557)
-shape = SubResource("RectangleShape2D_8vy2h")
-debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Area2D" unique_id=298586805]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(1577.0001, -3008.375)
+scale = Vector2(23.5, 521.2498)
+mesh = SubResource("BoxMesh_4liu5")
 
-[node name="Button5" type="Area2D" parent="Buttons" unique_id=1270168661]
-position = Vector2(507, 10)
+[node name="Blockade" type="StaticBody2D" parent="Area2D" unique_id=1302614921]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button5" unique_id=416398593]
-position = Vector2(-1533, 537)
-shape = SubResource("RectangleShape2D_8vy2h")
-debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D/Blockade" unique_id=19527140]
+position = Vector2(1576.25, -3009)
+shape = SubResource("RectangleShape2D_mmt5b")
 
-[node name="Button6" type="Area2D" parent="Buttons" unique_id=1016051259]
-position = Vector2(507, 10)
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=1492745624]
+self_modulate = Color(0.22797748, 0.07830045, 0.004567452, 1)
+position = Vector2(-691.7684, 1630.886)
+rotation = -0.13945137
+scale = Vector2(344.77554, -138.14088)
+mesh = SubResource("BoxMesh_wcjoi")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button6" unique_id=299111408]
-position = Vector2(-1395, 513)
-shape = SubResource("RectangleShape2D_8vy2h")
-debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
-
-[node name="Button7" type="Area2D" parent="Buttons" unique_id=160970633]
-position = Vector2(507, 10)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Buttons/Button7" unique_id=941479029]
-position = Vector2(-1263, 517)
-shape = SubResource("RectangleShape2D_8vy2h")
-debug_color = Color(0.4317923, 0.45776165, 1, 0.41960785)
-
-[node name="Meshes" type="Node" parent="." unique_id=617403420]
-
-[node name="MeshInstance2D" type="MeshInstance2D" parent="Meshes" unique_id=1761030659]
-position = Vector2(-1375, 106)
-scale = Vector2(389.99997, 57.999996)
-mesh = SubResource("BoxMesh_g4gaj")
-
-[node name="ButtonCounter1" type="MeshInstance2D" parent="Meshes" unique_id=2137797698]
-modulate = Color(0.7262233, 3.4172833e-06, 5.7756904e-07, 1)
-position = Vector2(-1542.0056, 105.01701)
-scale = Vector2(40.03402, 40.034023)
-mesh = SubResource("SphereMesh_g4gaj")
-
-[node name="ButtonCounter2" type="MeshInstance2D" parent="Meshes" unique_id=1553586619]
-modulate = Color(0.84813166, 0.48016566, 0, 1)
-position = Vector2(-1489.0055, 105.01701)
-scale = Vector2(40.03402, 40.034023)
-mesh = SubResource("SphereMesh_t1ett")
-
-[node name="ButtonCounter3" type="MeshInstance2D" parent="Meshes" unique_id=1826131998]
-modulate = Color(0.9999996, 0.7926173, 0.15353051, 1)
-position = Vector2(-1431.0055, 106.017006)
-scale = Vector2(40.03402, 40.034023)
-mesh = SubResource("SphereMesh_ju5bt")
-
-[node name="ButtonCounter4" type="MeshInstance2D" parent="Meshes" unique_id=566738919]
-modulate = Color(0.4369265, 0.72783625, 1.540184e-06, 1)
-position = Vector2(-1378.0055, 107.01701)
-scale = Vector2(40.03402, 40.034023)
-mesh = SubResource("SphereMesh_lhp3t")
-
-[node name="ButtonCounter5" type="MeshInstance2D" parent="Meshes" unique_id=1844386420]
-modulate = Color(0, 0.6874936, 0.8537282, 1)
-position = Vector2(-1323.0111, 107.03403)
-scale = Vector2(40.03402, 40.034023)
-mesh = SubResource("SphereMesh_gnsmo")
-
-[node name="ButtonCounter6" type="MeshInstance2D" parent="Meshes" unique_id=78997825]
-modulate = Color(0.7374538, 0.26135796, 0.99999994, 1)
-position = Vector2(-1265.0111, 108.03402)
-scale = Vector2(40.03402, 40.034023)
-mesh = SubResource("SphereMesh_psl12")
-
-[node name="ButtonCounter7" type="MeshInstance2D" parent="Meshes" unique_id=1613499398]
-modulate = Color(1, 0.24274257, 0.7728804, 1)
-position = Vector2(-1212.0111, 109.03403)
-scale = Vector2(40.03402, 40.034023)
-mesh = SubResource("SphereMesh_2ebs2")
+[node name="RockHint" type="MeshInstance2D" parent="MeshInstance2D2" unique_id=1384482523]
+position = Vector2(0.0024506142, 0.014571011)
+scale = Vector2(0.68785614, 2.6826596)
+mesh = SubResource("TextMesh_ra2i3")
 
 [connection signal="toggled" from="Player/GameUi/IndexButton" to="Player" method="_on_index_button_toggled"]
 [connection signal="editing_toggled" from="Player/GameUi/LineEdit" to="Player" method="_on_line_edit_editing_toggled"]
@@ -945,12 +1877,19 @@ mesh = SubResource("SphereMesh_2ebs2")
 [connection signal="body_entered" from="RockFolder/FlippedRock" to="Player" method="_on_flipped_rock_body_entered"]
 [connection signal="body_entered" from="RockFolder/RockRockson" to="Player" method="_on_rock_rockson_body_entered"]
 [connection signal="body_entered" from="RockFolder/SpeedRock" to="Player" method="_on_speed_rock_body_entered"]
+[connection signal="body_entered" from="RockFolder/RockPaperScissorsRock" to="Player" method="_on_rock_paper_scissors_rock_body_entered"]
+[connection signal="body_entered" from="RockFolder/Rainbow Rock" to="Player" method="_on_rainbow_rock_body_entered"]
 [connection signal="body_entered" from="SpeedBooster" to="Player" method="_on_speed_booster_body_entered"]
 [connection signal="body_exited" from="SpeedBooster" to="Player" method="_on_speed_booster_body_exited"]
 [connection signal="body_entered" from="Doors/BingusDoor" to="Doors" method="_on_bingus_door_body_entered"]
 [connection signal="body_exited" from="Doors/BingusDoor" to="Doors" method="_on_bingus_door_body_exited"]
+[connection signal="body_entered" from="Doors/BingusDoorReturn" to="Doors" method="_on_bingus_door_return_body_entered"]
+[connection signal="body_exited" from="Doors/BingusDoorReturn" to="Doors" method="_on_bingus_door_return_body_exited"]
+[connection signal="body_entered" from="Doors/ButtonDoorReturn" to="Doors" method="_on_bingus_door_return_2_body_entered"]
+[connection signal="body_exited" from="Doors/ButtonDoorReturn" to="Doors" method="_on_bingus_door_return_2_body_exited"]
 [connection signal="body_entered" from="Doors/ButtonDoor" to="Doors/ButtonDoor" method="_on_body_entered"]
 [connection signal="body_exited" from="Doors/ButtonDoor" to="Doors/ButtonDoor" method="_on_body_exited"]
+[connection signal="body_entered" from="SpeedRunLava" to="Doors" method="_on_speed_run_lava_body_entered"]
 [connection signal="body_entered" from="Buttons/Button1" to="Doors/ButtonDoor" method="_on_button_1_body_entered"]
 [connection signal="body_entered" from="Buttons/Button2" to="Doors/ButtonDoor" method="_on_button_2_body_entered"]
 [connection signal="body_entered" from="Buttons/Button3" to="Doors/ButtonDoor" method="_on_button_3_body_entered"]
@@ -958,8 +1897,10 @@ mesh = SubResource("SphereMesh_2ebs2")
 [connection signal="body_entered" from="Buttons/Button5" to="Doors/ButtonDoor" method="_on_button_5_body_entered"]
 [connection signal="body_entered" from="Buttons/Button6" to="Doors/ButtonDoor" method="_on_button_6_body_entered"]
 [connection signal="body_entered" from="Buttons/Button7" to="Doors/ButtonDoor" method="_on_button_7_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Player" method="_on_area_2d_body_entered"]
 
 [editable path="Player/Index"]
 [editable path="Player/GameUi"]
 [editable path="Player/Menu"]
 [editable path="Player/CollectionUI"]
+[editable path="Player/RockPaperScissors"]

@@ -22,6 +22,8 @@ var collected = 0
 var collected_normanly_rock = false
 var collected_flipped_rock = false
 var collected_speed_rock = false
+var collected_rainbow_rock = false
+var collected_rock_paper_scissors_rock = false
 var collected_rock_rockson = false
 
 """ ===== Repeated Functions Below ===== Repeated Functions Below ===== Repeated Functions Below ===== """
@@ -67,9 +69,9 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	
 # Handles Speed Booster
-func _on_speed_booster_body_entered(body: Node2D) -> void:
+func _on_speed_booster_body_entered(_body: Node2D) -> void:
 	speed = boosted_speed
-func _on_speed_booster_body_exited(body: Node2D) -> void:
+func _on_speed_booster_body_exited(_body: Node2D) -> void:
 	speed = ORIGINAL_SPEED
 
 
@@ -77,7 +79,7 @@ func _on_speed_booster_body_exited(body: Node2D) -> void:
 """ ===== Rock Collecting Scripts Below ===== Rock Collecting Scripts Below ===== Rock Collecting Scripts Below ===== """
 
 # Handles rock 1
-func _on_normanly_rock_body_entered(body: Node2D) -> void:
+func _on_normanly_rock_body_entered(_body: Node2D) -> void:
 	if not collected_normanly_rock:
 		$"Index/Background/RockLabel1".color = Color(0.0, 0.706, 0.0, 1.0)
 		collection_tween()
@@ -101,7 +103,7 @@ func _on_normanly_rock_body_entered(body: Node2D) -> void:
 		pass
 
 # Handles rock 2
-func _on_flipped_rock_body_entered(body: Node2D) -> void:
+func _on_flipped_rock_body_entered(_body: Node2D) -> void:
 	if not collected_flipped_rock:
 		$Index/Background/RockLabel2.color = Color(0.0, 0.706, 0.0, 1.0)
 		collection_tween()
@@ -124,7 +126,7 @@ func _on_flipped_rock_body_entered(body: Node2D) -> void:
 		pass
 
 # Handles rock 3
-func _on_speed_rock_body_entered(body: Node2D) -> void:
+func _on_speed_rock_body_entered(_body: Node2D) -> void:
 	if not collected_speed_rock:
 		$Index/Background/RockLabel3.color = Color(0.0, 0.706, 0.0, 1.0)
 		collection_tween()
@@ -146,9 +148,56 @@ func _on_speed_rock_body_entered(body: Node2D) -> void:
 	else:
 		pass
 
+# Handels rock 4
+func _on_rainbow_rock_body_entered(_body: Node2D) -> void:
+	if not collected_rainbow_rock:
+		$Index/Background/RockLabel4.color = Color(0.0, 0.706, 0.0, 1.0)
+		collection_tween()
+		collection_ui_text.text = ("You found Rainbow Rock")
+		collected += 1
+		collected_rainbow_rock = true
+		# Prevents recollect from appearing instantly
+		db = false
+		await get_tree().create_timer(5).timeout
+		db = true
+		
+	# Handles recollect text
+	elif db:
+		db = false
+		collection_tween()
+		collection_ui_text.text = ("You already found Rainbow Rock")
+		await get_tree().create_timer(5).timeout
+		db = true
+	else:
+		pass
+
+# Handels rock 5
+func _on_rock_paper_scissors_rock_body_entered(_body: Node2D) -> void:
+	if not collected_rock_paper_scissors_rock:
+		$Index/Background/RockLabel5.color = Color(0.0, 0.706, 0.0, 1.0)
+		collection_tween()
+		collection_ui_text.text = ("You found Rock Paper Scissors Rock")
+		collected += 1
+		collected_rock_paper_scissors_rock = true
+		# Prevents recollect from appearing instantly
+		db = false
+		await get_tree().create_timer(5).timeout
+		db = true
+		
+	# Handles recollect text
+	elif db:
+		db = false
+		collection_tween()
+		collection_ui_text.text = ("You already found Rock Paper Scissors Rock")
+		await get_tree().create_timer(5).timeout
+		db = true
+	else:
+		pass
+
+
 
 # Handles rock 6
-func _on_rock_rockson_body_entered(body: Node2D) -> void:
+func _on_rock_rockson_body_entered(_body: Node2D) -> void:
 	if not collected_rock_rockson:
 		$Index/Background/RockLabel6.color = Color(0.0, 0.706, 0.0, 1.0)
 		collection_tween()
@@ -201,11 +250,11 @@ func _on_line_edit_editing_toggled(toggled_on: bool) -> void:
 
 # Handles text answers
 func _on_line_edit_text_submitted(new_text: String) -> void:
-	if new_text == "Bingus":
+	if new_text == "bingus":
 		await confirmation()
-		
 		# Correct answer handling
-		position = Vector2(575,323)
+		$"../StaticBodyFolder/JailCell/CollisionShape2D".set_deferred("disabled", true)
+		$"../StaticBodyFolder/JailCell/MeshInstance2D".hide()
 
 	elif new_text == "Dingus":
 		await confirmation()
@@ -233,3 +282,8 @@ func _on_line_edit_text_submitted(new_text: String) -> void:
 		await get_tree().create_timer(.5).timeout
 		$GameUi/LineEdit.modulate = Color(1.0, 1.0, 1.0, 1.0)
 		$GameUi/LineEdit.text = ("")
+
+
+func _on_area_2d_body_entered(body: Node2D) -> void:
+	$RockPaperScissors.show()
+	
